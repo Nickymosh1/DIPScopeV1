@@ -5,7 +5,19 @@ const root = pathToFileURL(path.resolve(process.env.ELEXON_STAGE) + path.sep);
 const spec = JSON.parse(fs.readFileSync(new URL('sources/elexon-current.json', root)));
 const catalogue = JSON.parse(fs.readFileSync(new URL('interfaceData.json', root)));
 const schemas = spec.components.schemas;
-const resolve = s => s.$ref ? resolve(schemas[s.$ref.split('/').pop()]) : s;
+const resolve = (s, seen = []) => {
+  if (!s || typeof s !== 'object') return s;
+  let base = {};
+  if (s.$ref) {
+    const name = s.$ref.split('/').pop();
+    if (!schemas[name] || seen.includes(name)) throw Error('Invalid/cyclic reference: ' + name);
+    base = resolve(schemas[name], [...seen, name]);
+  } else if (s.allOf) {
+    if (s.allOf.length !== 1) throw Error('Unsupported allOf composition');
+    base = resolve(s.allOf[0], seen);
+  }
+  return { ...base, ...Object.fromEntries(Object.entries(s).filter(([k]) => k !== '$ref' && k !== 'allOf')) };
+};
 const source = { version: spec.info.version, url: catalogue._catalogueMeta.reconciliation.url, checkedDate: catalogue._catalogueMeta.reconciliation.checkedDate };
 function issues(value, raw, path = 'payload') {
   const s = resolve(raw), result = [];

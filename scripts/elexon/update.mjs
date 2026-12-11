@@ -56,7 +56,17 @@ export function preflight(spec,data) {
   const local=data.interfaces.map(i=>i.id.split('/')[0]).sort();
   const remote=Object.keys(spec.components.schemas).filter(k=>/^IF-\d{3}-Payload$/.test(k)).map(k=>k.slice(0,6)).sort();
   assert.deepEqual(remote,local,'Interface list changed: add/remove interfaces through a human review before importing');
-  const checkComposition=(v,location='')=>{if(!v||typeof v!=='object')return;assert.ok(!v.allOf && !v.anyOf,'Schema composition requires importer review');if(v.oneOf)assert.match(location,/\/(IF-\d{3}-Payload|DIPMessage(?:Egress)?\/properties\/payload)$/,'Nested schema alternatives require importer review');for(const [key,child]of Object.entries(v))checkComposition(child,location+'/'+key);};
+  const checkComposition=(v,location='')=>{
+    if(!v||typeof v!=='object')return;
+    if(v.anyOf)throw Error('Schema anyOf requires importer review at '+(location||'/'));
+    if(v.allOf){
+      const annotationKeys=new Set(['nullable','description','example','title','deprecated','externalDocs','readOnly','writeOnly']);
+      assert.ok(Array.isArray(v.allOf)&&v.allOf.length===1&&Object.keys(v.allOf[0]||{}).length===1&&typeof v.allOf[0].$ref==='string','Unsupported allOf composition requires importer review at '+(location||'/'));
+      assert.ok(Object.keys(v).filter(k=>k!=='allOf').every(k=>annotationKeys.has(k)),'Unsupported allOf sibling constraints require importer review at '+(location||'/'));
+    }
+    if(v.oneOf)assert.match(location,/\/(IF-\d{3}-Payload|DIPMessage(?:Egress)?\/properties\/payload)$/,'Nested schema alternatives require importer review at '+(location||'/'));
+    for(const [key,child]of Object.entries(v))checkComposition(child,location+'/'+key);
+  };
   checkComposition(spec);
   const visit=(v)=>{if(!v||typeof v!=='object')return;if(v.$ref){assert.ok(v.$ref.startsWith('#/components/'),'External references require review');const parts=v.$ref.slice(2).split('/');let target=spec;for(const p of parts)target=target?.[p];assert.ok(target,'Unresolved reference '+v.$ref);}for(const child of Object.values(v))visit(child);};
   visit(spec);
@@ -72,7 +82,12 @@ function verify(spec,before,after) {
   assert.deepEqual(after.dataBlocksCatalogue,before.dataBlocksCatalogue);
   assert.deepEqual(after.rejectionCodesCatalogue,before.rejectionCodesCatalogue);
   const schemas=spec.components.schemas;
-  const resolve=s=>s.$ref ? {...resolve(schemas[s.$ref.split('/').pop()]),...Object.fromEntries(Object.entries(s).filter(([k])=>k!=='$ref'))} : s;
+  const resolve=(s,seen=[])=>{
+    if(!s||typeof s!=='object')return s;
+    if(s.$ref){const name=s.$ref.split('/').pop();assert.ok(schemas[name]&&!seen.includes(name),'Invalid/cyclic reference: '+name);return {...resolve(schemas[name],[...seen,name]),...Object.fromEntries(Object.entries(s).filter(([k])=>k!=='$ref'))};}
+    if(s.allOf){assert.ok(s.allOf.length===1,'Unsupported allOf during verification');return {...resolve(s.allOf[0],seen),...Object.fromEntries(Object.entries(s).filter(([k])=>k!=='allOf'))};}
+    return s;
+  };
   function checkNodes(nodes,properties,required=[]) {
     assert.deepEqual(nodes.map(n=>n.key).sort(),Object.keys(properties||{}).sort());
     for(const node of nodes){
@@ -89,7 +104,7 @@ function verify(spec,before,after) {
     const old=before.interfaces.find(i=>i.id===iface.id);
     for(const [k,v]of Object.entries(old))if(!['technicalVariants','technicalSource','eventCodes','catalogueEventCodes'].includes(k))assert.deepEqual(iface[k],v,'Business field changed '+k);
     const payload=schemas[iface.id.split('/')[0]+'-Payload'];
-    const variants=(payload.oneOf||[payload]).map(resolve);
+    const variants=(payload.oneOf||[payload]).map(s=>resolve(s));
     const events=variants.flatMap(v=>resolve(resolve(v.properties.CommonBlock).properties.S0).properties.eventCode.enum.map(e=>e.replace(/^\[|\]$/g,'')));
     assert.deepEqual(Object.keys(iface.technicalVariants).sort(),events.sort());
     for(const v of Object.values(iface.technicalVariants))for(const [container,key]of [['CommonBlock','common'],['CustomBlock','custom']]){
