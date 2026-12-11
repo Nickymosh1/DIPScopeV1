@@ -10,12 +10,19 @@ const data = JSON.parse(fs.readFileSync(new URL('input-catalogue.json', root)));
 const schemas = spec.components.schemas;
 const source = { version: spec.info.version, checkedDate: process.env.ELEXON_CHECK_DATE, url: process.env.ELEXON_SOURCE_URL, sha256: createHash('sha256').update(raw).digest('hex') };
 const report = { source, interfaces: [], exampleUpdates: [], unmappedFields: [], sourceCaveats: ['The source eventCode enums contain square brackets; these are retained in field constraints and removed only from event selector labels.', 'Technical schema coverage does not verify business routing, effective dates or the historical catalogue descriptions.'] };
-const refName = value => value?.$ref?.split('/').pop();
+const refName = value => value?.$ref?.split('/').pop() || (value?.allOf?.length === 1 ? refName(value.allOf[0]) : null);
 function resolve(value, seen = []) {
-  if (!value?.$ref) return value;
-  const name = refName(value);
-  if (!schemas[name] || seen.includes(name)) throw Error('Invalid/cyclic reference: ' + name);
-  return { ...resolve(schemas[name], [...seen, name]), ...Object.fromEntries(Object.entries(value).filter(([k]) => k !== '$ref')) };
+  if (!value || typeof value !== 'object') return value;
+  let base = {};
+  if (value.$ref) {
+    const name = refName(value);
+    if (!schemas[name] || seen.includes(name)) throw Error('Invalid/cyclic reference: ' + name);
+    base = resolve(schemas[name], [...seen, name]);
+  } else if (value.allOf) {
+    if (value.allOf.length !== 1) throw Error('Unsupported allOf composition');
+    base = resolve(value.allOf[0], seen);
+  }
+  return { ...base, ...Object.fromEntries(Object.entries(value).filter(([k]) => k !== '$ref' && k !== 'allOf')) };
 }
 const blockFor = name => Object.entries(data.dataBlocksCatalogue).find(([, b]) => b.shortCode === name);
 function itemFor(key, value, block) {
