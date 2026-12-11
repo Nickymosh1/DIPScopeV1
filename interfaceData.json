@@ -722,7 +722,7 @@
             "U"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-016": {
@@ -785,7 +785,7 @@
             "x"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-018": {
@@ -838,7 +838,7 @@
           "maxLength": 50,
           "example": "MTR-123-123"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-020": {
@@ -871,7 +871,7 @@
           "maxLength": 50,
           "example": "SDS-123-123"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-021": {
@@ -899,7 +899,7 @@
           "type": "boolean",
           "example": true
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-022": {
@@ -927,7 +927,7 @@
           "type": "boolean",
           "example": true
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-023": {
@@ -988,7 +988,7 @@
             "N"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-026": {
@@ -1064,7 +1064,7 @@
           "maxLength": 4,
           "example": "SWAL"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-030": {
@@ -1093,7 +1093,7 @@
           "type": "boolean",
           "example": true
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-031": {
@@ -1135,7 +1135,7 @@
           ],
           "example": "T"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-032": {
@@ -1198,7 +1198,7 @@
             "U"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-034": {
@@ -1259,7 +1259,7 @@
             "E"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-036": {
@@ -1344,7 +1344,7 @@
             "_P"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-038": {
@@ -1430,7 +1430,7 @@
             "_P"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-040": {
@@ -1600,7 +1600,7 @@
           "maxLength": 60,
           "example": "SIEMENS ZMD120AR44.0200.C4"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-050": {
@@ -1643,7 +1643,7 @@
             "A"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-051": {
@@ -1708,7 +1708,7 @@
             "RE"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-053": {
@@ -1778,7 +1778,7 @@
           "maxLength": 4,
           "example": "MAP1"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-056": {
@@ -1943,7 +1943,7 @@
             "2CEF"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-060": {
@@ -2128,7 +2128,7 @@
             "10"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-077": {
@@ -2206,7 +2206,7 @@
             "L"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-081": {
@@ -2239,7 +2239,7 @@
           "multipleOf": 15,
           "example": 30
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-082": {
@@ -2383,7 +2383,7 @@
             "EA13"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-085": {
@@ -2416,7 +2416,7 @@
           "maxLength": 23,
           "example": "0C-A2-F4-00-00-76-21-BC"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-086": {
@@ -2560,7 +2560,7 @@
             "Z"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-091": {
@@ -2593,7 +2593,7 @@
           "maximum": 9,
           "example": 5
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-092": {
@@ -2626,7 +2626,7 @@
           "maxLength": 200,
           "example": "Free format Maintenance Notes"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-093": {
@@ -2659,7 +2659,7 @@
           "maxLength": 2000,
           "example": "Free format Additional Information Notes"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-094": {
@@ -2702,7 +2702,7 @@
             "S"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-096": {
@@ -2847,7 +2847,7 @@
             "89"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-097": {
@@ -2916,7 +2916,7 @@
             "19"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-098": {
@@ -3047,7 +3047,7 @@
           "maxLength": 2,
           "example": "01"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-104": {
@@ -3163,7 +3163,7 @@
           "minLength": 1,
           "maxLength": 2000
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-121": {
@@ -3218,7 +3218,7 @@
           "pattern": "^\\d{1,2}$",
           "example": "02"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-123": {
@@ -3253,7 +3253,7 @@
           "pattern": "^\\d{4,4}$",
           "example": "0123"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-124": {
@@ -3347,7 +3347,7 @@
             "x"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-127": {
@@ -3373,7 +3373,7 @@
           "description": "An indicator to show whether the Consumption Component is for a metered supply or unmetered supply.",
           "type": "boolean"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-128": {
@@ -3404,7 +3404,7 @@
           "maxLength": 3,
           "example": 999
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-129": {
@@ -3463,7 +3463,7 @@
             "T"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-131": {
@@ -3504,7 +3504,7 @@
             "X"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-134": {
@@ -3536,7 +3536,7 @@
           "maxLength": 4,
           "example": "TRIL"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-135": {
@@ -3623,7 +3623,7 @@
             "F"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-138": {
@@ -3695,7 +3695,7 @@
           "maxLength": 200,
           "example": "REJ999 - This a rejection message"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-145": {
@@ -3843,7 +3843,7 @@
             "D"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-151": {
@@ -3885,7 +3885,7 @@
             "E"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-152": {
@@ -3965,7 +3965,7 @@
             "B"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-155": {
@@ -4073,7 +4073,7 @@
             "II"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-161": {
@@ -4102,7 +4102,7 @@
           "maximum": 9999999,
           "example": 1234567
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-162": {
@@ -4135,7 +4135,7 @@
           "maxLength": 50,
           "example": "SUP-REF-99"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-163": {
@@ -4246,7 +4246,7 @@
             "X"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-167": {
@@ -4310,7 +4310,7 @@
           "type": "string",
           "maxLength": 50
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-191": {
@@ -4338,7 +4338,7 @@
           "minLength": 23,
           "maxLength": 23
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-192": {
@@ -4368,7 +4368,7 @@
           "minLength": 23,
           "maxLength": 23
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-193": {
@@ -4418,7 +4418,7 @@
           "minLength": 1,
           "maxLength": 50
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-195": {
@@ -4462,7 +4462,7 @@
             "5"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-196": {
@@ -4836,7 +4836,7 @@
           "maximum": 999,
           "example": 123
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-500": {
@@ -4980,7 +4980,7 @@
           "minimum": 0,
           "maximum": 100
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-800": {
@@ -5028,7 +5028,7 @@
             "ALG"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-801": {
@@ -5267,7 +5267,7 @@
             "RELATED"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-822": {
@@ -5487,7 +5487,7 @@
           "type": "boolean",
           "example": false
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-838": {
@@ -5531,7 +5531,7 @@
             "x"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-839": {
@@ -5672,7 +5672,7 @@
           "type": "string",
           "maxLength": 36
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-850": {
@@ -5720,7 +5720,7 @@
           "maxLength": 200,
           "example": "ISD"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-961": {
@@ -5749,7 +5749,7 @@
           "maxLength": 10,
           "example": "1.1.1"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-962": {
@@ -5798,7 +5798,7 @@
           "maxLength": 10,
           "example": 1
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-964": {
@@ -5827,7 +5827,7 @@
           "maxLength": 50,
           "example": "ISD - Supplier Selection"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-965": {
@@ -5860,7 +5860,7 @@
           "maxLength": 200,
           "example": "ISD tables that Suppliers want only"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-966": {
@@ -5889,7 +5889,7 @@
           "maxLength": 10,
           "example": "1.1.1"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-967": {
@@ -5942,7 +5942,7 @@
           "maxLength": 10,
           "example": "JSON"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-977": {
@@ -6028,7 +6028,7 @@
             "x"
           ]
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-980": {
@@ -6173,7 +6173,7 @@
           "maxLength": 8,
           "example": "PUB-001"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-987": {
@@ -6219,7 +6219,7 @@
           "nullable": false,
           "type": "boolean"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-989": {
@@ -7570,7 +7570,7 @@
           "maxLength": 10,
           "example": "ZIP"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     },
     "DI-970": {
@@ -7602,7 +7602,7 @@
           "maxLength": 225,
           "example": "http:\\\\filestore.io\\folder\\filename.ZIP"
         },
-        "sourceVersion": "2.2.1"
+        "sourceVersion": "2.3.1"
       }
     }
   },
@@ -10587,6 +10587,10 @@
       "notes": [
         "Contains B004_DomPremiseIndicator; used for the incoming party in COS."
       ],
+      "catalogueEventCodes": [
+        "ChangeOfSupplier",
+        "InitialRegistration"
+      ],
       "technicalVariants": {
         "InitialRegistration": {
           "schemaRef": "IF-001-InitialRegistration",
@@ -11997,8 +12001,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ChangeOfSupplier": {
           "schemaRef": "IF-001-ChangeOfSupplier",
@@ -13540,19 +13544,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ChangeOfSupplier",
-        "InitialRegistration"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -13662,6 +13662,9 @@
         }
       ],
       "eventCodes": [
+        "GainMPANInfo"
+      ],
+      "catalogueEventCodes": [
         "GainMPANInfo"
       ],
       "technicalVariants": {
@@ -15808,18 +15811,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "GainMPANInfo"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -15883,6 +15883,11 @@
       "eventCodes": [
         "MSDeAppRM",
         "DSDeAppRM",
+        "ReverseMigNotification"
+      ],
+      "catalogueEventCodes": [
+        "DSDeAppRM",
+        "MSDeAppRM",
         "ReverseMigNotification"
       ],
       "technicalVariants": {
@@ -16538,8 +16543,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSDeAppRM": {
           "schemaRef": "IF-003-DSDeAppRM",
@@ -17193,8 +17198,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReverseMigNotification": {
           "schemaRef": "IF-003-ReverseMigNotification",
@@ -17744,20 +17749,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSDeAppRM",
-        "MSDeAppRM",
-        "ReverseMigNotification"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -17795,6 +17795,9 @@
         }
       ],
       "eventCodes": [
+        "CommsHubInfo"
+      ],
+      "catalogueEventCodes": [
         "CommsHubInfo"
       ],
       "technicalVariants": {
@@ -18331,18 +18334,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "CommsHubInfo"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -18397,6 +18397,13 @@
         "MeterExchange",
         "MeterUpdate",
         "MeterHistoryUpdate"
+      ],
+      "catalogueEventCodes": [
+        "MeterExchange",
+        "MeterHistoryUpdate",
+        "MeterInstall",
+        "MeterRemoval",
+        "MeterUpdate"
       ],
       "technicalVariants": {
         "MeterInstall": {
@@ -19135,8 +19142,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterRemoval": {
           "schemaRef": "IF-005-MeterRemoval",
@@ -19615,8 +19622,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterExchange": {
           "schemaRef": "IF-005-MeterExchange",
@@ -20397,8 +20404,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterUpdate": {
           "schemaRef": "IF-005-MeterUpdate",
@@ -21179,8 +21186,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterHistoryUpdate": {
           "schemaRef": "IF-005-MeterHistoryUpdate",
@@ -21911,22 +21918,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MeterExchange",
-        "MeterHistoryUpdate",
-        "MeterInstall",
-        "MeterRemoval",
-        "MeterUpdate"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -21993,6 +21993,13 @@
         "MeterExchange",
         "MeterUpdate",
         "MeterHistoryUpdate"
+      ],
+      "catalogueEventCodes": [
+        "MeterExchange",
+        "MeterHistoryUpdate",
+        "MeterInstall",
+        "MeterRemoval",
+        "MeterUpdate"
       ],
       "technicalVariants": {
         "MeterInstall": {
@@ -23018,8 +23025,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterRemoval": {
           "schemaRef": "IF-006-MeterRemoval",
@@ -23785,8 +23792,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterExchange": {
           "schemaRef": "IF-006-MeterExchange",
@@ -24854,8 +24861,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterUpdate": {
           "schemaRef": "IF-006-MeterUpdate",
@@ -25923,8 +25930,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MeterHistoryUpdate": {
           "schemaRef": "IF-006-MeterHistoryUpdate",
@@ -26942,22 +26949,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MeterExchange",
-        "MeterHistoryUpdate",
-        "MeterInstall",
-        "MeterRemoval",
-        "MeterUpdate"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -26999,6 +26999,10 @@
         }
       ],
       "eventCodes": [
+        "EnergisationStatusChange",
+        "EnergisationStatusFailure"
+      ],
+      "catalogueEventCodes": [
         "EnergisationStatusChange",
         "EnergisationStatusFailure"
       ],
@@ -27483,8 +27487,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "EnergisationStatusFailure": {
           "schemaRef": "IF-007-EnergisationStatusFailure",
@@ -28066,19 +28070,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "EnergisationStatusChange",
-        "EnergisationStatusFailure"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -28120,6 +28120,9 @@
         }
       ],
       "eventCodes": [
+        "EnergisationStatusChange"
+      ],
+      "catalogueEventCodes": [
         "EnergisationStatusChange"
       ],
       "technicalVariants": {
@@ -28654,18 +28657,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "EnergisationStatusChange"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -28714,6 +28714,11 @@
         "MPANDisconnection",
         "MPANReconnection",
         "CSSDeRegistration"
+      ],
+      "catalogueEventCodes": [
+        "CSSDeRegistration",
+        "MPANDisconnection",
+        "MPANReconnection"
       ],
       "technicalVariants": {
         "MPANDisconnection": {
@@ -29195,8 +29200,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MPANReconnection": {
           "schemaRef": "IF-009-MPANReconnection",
@@ -29663,8 +29668,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "CSSDeRegistration": {
           "schemaRef": "IF-009-CSSDeRegistration",
@@ -30131,20 +30136,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "CSSDeRegistration",
-        "MPANDisconnection",
-        "MPANReconnection"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -30202,6 +30202,9 @@
         }
       ],
       "eventCodes": [
+        "ActivePowerDefaulted"
+      ],
+      "catalogueEventCodes": [
         "ActivePowerDefaulted"
       ],
       "technicalVariants": {
@@ -31041,18 +31044,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ActivePowerDefaulted"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -31110,6 +31110,10 @@
         }
       ],
       "eventCodes": [
+        "ActivePowerRejected",
+        "ConsumptionOnDeEnergisedMPAN"
+      ],
+      "catalogueEventCodes": [
         "ActivePowerRejected",
         "ConsumptionOnDeEnergisedMPAN"
       ],
@@ -31950,8 +31954,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ConsumptionOnDeEnergisedMPAN": {
           "schemaRef": "IF-014-Payload",
@@ -32789,19 +32793,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ActivePowerRejected",
-        "ConsumptionOnDeEnergisedMPAN"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -32835,6 +32835,9 @@
         }
       ],
       "eventCodes": [
+        "ConsumptionReplay"
+      ],
+      "catalogueEventCodes": [
         "ConsumptionReplay"
       ],
       "technicalVariants": {
@@ -33270,18 +33273,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConsumptionReplay"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -33364,6 +33364,13 @@
         "ActivePowerRejected",
         "ActivePowerDefaulted",
         "ConsumptionRequestRejected"
+      ],
+      "catalogueEventCodes": [
+        "ActivePower",
+        "ActivePowerDefaulted",
+        "ActivePowerRejected",
+        "ReactivePower",
+        "ReplayRequestRejected"
       ],
       "technicalVariants": {
         "ActivePower": {
@@ -34333,8 +34340,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReactivePower": {
           "schemaRef": "IF-016-ReactivePower",
@@ -35303,8 +35310,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ActivePowerRejected": {
           "schemaRef": "IF-016-ActivePowerRejected",
@@ -36323,8 +36330,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ActivePowerDefaulted": {
           "schemaRef": "IF-016-ActivePowerDefaulted",
@@ -37344,8 +37351,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ConsumptionRequestRejected": {
           "schemaRef": "IF-016-ConsumptionRequestRejected",
@@ -37829,22 +37836,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ActivePower",
-        "ActivePowerDefaulted",
-        "ActivePowerRejected",
-        "ReactivePower",
-        "ReplayRequestRejected"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -37916,6 +37916,15 @@
       ],
       "notes": [
         "IF-018 is not sent in the Change of Supply scenario. For COS, rely on IF-001 and IF-036."
+      ],
+      "catalogueEventCodes": [
+        "AddressChg",
+        "DCCEnrolment",
+        "DUOSTariffIDChg",
+        "DomPremInd",
+        "EnergyDirection",
+        "GSPChg",
+        "MUMIndicator"
       ],
       "technicalVariants": {
         "AddressChg": {
@@ -38566,8 +38575,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "GSPChg": {
           "schemaRef": "IF-018-GSPChg",
@@ -39217,8 +39226,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DomPremInd": {
           "schemaRef": "IF-018-DomPremInd",
@@ -39722,8 +39731,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DUOSTariffIDChg": {
           "schemaRef": "IF-018-DUOSTariffIDChg",
@@ -40229,8 +40238,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "EnergyDirection": {
           "schemaRef": "IF-018-EnergyDirection",
@@ -40770,8 +40779,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DCCEnrolment": {
           "schemaRef": "IF-018-DCCEnrolment",
@@ -41281,8 +41290,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MUMIndicator": {
           "schemaRef": "IF-018-MUMIndicator",
@@ -41822,24 +41831,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "AddressChg",
-        "DCCEnrolment",
-        "DUOSTariffIDChg",
-        "DomPremInd",
-        "EnergyDirection",
-        "GSPChg",
-        "MUMIndicator"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -41919,6 +41919,14 @@
       ],
       "notes": [
         "IE001 error code corrected in DES138 under MHHS-DIN-1186."
+      ],
+      "catalogueEventCodes": [
+        "LinkedImportExportAdd",
+        "LinkedImportExportCreate",
+        "LinkedImportExportRemove",
+        "RelatedAdd",
+        "RelatedCreate",
+        "RelatedRemove"
       ],
       "technicalVariants": {
         "LinkedImportExportCreate": {
@@ -42425,8 +42433,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "LinkedImportExportAdd": {
           "schemaRef": "IF-019-Payload",
@@ -42932,8 +42940,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "LinkedImportExportRemove": {
           "schemaRef": "IF-019-Payload",
@@ -43439,8 +43447,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "RelatedCreate": {
           "schemaRef": "IF-019-Payload",
@@ -43946,8 +43954,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "RelatedAdd": {
           "schemaRef": "IF-019-Payload",
@@ -44453,8 +44461,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "RelatedRemove": {
           "schemaRef": "IF-019-Payload",
@@ -44960,23 +44968,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "LinkedImportExportAdd",
-        "LinkedImportExportCreate",
-        "LinkedImportExportRemove",
-        "RelatedAdd",
-        "RelatedCreate",
-        "RelatedRemove"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -45064,6 +45064,14 @@
         "LinkedImportExportRemove",
         "RelatedCreate",
         "RelatedAdd",
+        "RelatedRemove"
+      ],
+      "catalogueEventCodes": [
+        "LinkedImportExportAdd",
+        "LinkedImportExportCreate",
+        "LinkedImportExportRemove",
+        "RelatedAdd",
+        "RelatedCreate",
         "RelatedRemove"
       ],
       "technicalVariants": {
@@ -45957,8 +45965,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "LinkedImportExportAdd": {
           "schemaRef": "IF-020-LinkedImportExportAdd",
@@ -46850,8 +46858,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "LinkedImportExportRemove": {
           "schemaRef": "IF-020-LinkedImportExportRemove",
@@ -47743,8 +47751,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "RelatedCreate": {
           "schemaRef": "IF-020-RelatedCreate",
@@ -48295,8 +48303,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "RelatedAdd": {
           "schemaRef": "IF-020-RelatedAdd",
@@ -48847,8 +48855,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "RelatedRemove": {
           "schemaRef": "IF-020-RelatedRemove",
@@ -49399,23 +49407,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "LinkedImportExportAdd",
-        "LinkedImportExportCreate",
-        "LinkedImportExportRemove",
-        "RelatedAdd",
-        "RelatedCreate",
-        "RelatedRemove"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -49469,6 +49469,10 @@
         }
       ],
       "eventCodes": [
+        "ActivePower",
+        "ReactivePower"
+      ],
+      "catalogueEventCodes": [
         "ActivePower",
         "ReactivePower"
       ],
@@ -50259,8 +50263,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReactivePower": {
           "schemaRef": "IF-021-Payload",
@@ -51048,19 +51052,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ActivePower",
-        "ReactivePower"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -51102,6 +51102,9 @@
         }
       ],
       "eventCodes": [
+        "LSSPeriodData"
+      ],
+      "catalogueEventCodes": [
         "LSSPeriodData"
       ],
       "technicalVariants": {
@@ -51741,18 +51744,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "LSSPeriodData"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -51798,6 +51798,9 @@
         }
       ],
       "eventCodes": [
+        "LSSTotalsData"
+      ],
+      "catalogueEventCodes": [
         "LSSTotalsData"
       ],
       "technicalVariants": {
@@ -52499,18 +52502,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "LSSTotalsData"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -52566,6 +52566,14 @@
         "SN-RemoteDisabled",
         "SN-SupplierAC",
         "SN-OffPeakDec"
+      ],
+      "catalogueEventCodes": [
+        "SN-NoComms",
+        "SN-OffPeakDec",
+        "SN-RemoteDisabled",
+        "SN-RemoteEnabled",
+        "SN-SupplierAC",
+        "SN-Vacant"
       ],
       "technicalVariants": {
         "SN-Vacant": {
@@ -53060,8 +53068,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SN-NoComms": {
           "schemaRef": "IF-024-SN-NoComms",
@@ -53555,8 +53563,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SN-RemoteEnabled": {
           "schemaRef": "IF-024-SN-RemoteEnabled",
@@ -54079,8 +54087,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SN-RemoteDisabled": {
           "schemaRef": "IF-024-SN-RemoteDisabled",
@@ -54603,8 +54611,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SN-SupplierAC": {
           "schemaRef": "IF-024-SN-SupplierAC",
@@ -55127,8 +55135,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SN-OffPeakDec": {
           "schemaRef": "IF-024-SN-OffPeakDec",
@@ -55609,23 +55617,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "SN-NoComms",
-        "SN-OffPeakDec",
-        "SN-RemoteDisabled",
-        "SN-RemoteEnabled",
-        "SN-SupplierAC",
-        "SN-Vacant"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -55698,6 +55698,12 @@
         }
       ],
       "eventCodes": [
+        "ConsentGranularity",
+        "IHDInfo",
+        "SMSO",
+        "SSCandProfileClass"
+      ],
+      "catalogueEventCodes": [
         "ConsentGranularity",
         "IHDInfo",
         "SMSO",
@@ -56214,8 +56220,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "IHDInfo": {
           "schemaRef": "IF-025-IHDInfo",
@@ -56729,8 +56735,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SMSO": {
           "schemaRef": "IF-025-SMSO",
@@ -57238,8 +57244,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SSCandProfileClass": {
           "schemaRef": "IF-025-SSCandProfileClass",
@@ -57778,21 +57784,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConsentGranularity",
-        "IHDInfo",
-        "SMSO",
-        "SSCandProfileClass"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -57870,6 +57870,12 @@
         }
       ],
       "eventCodes": [
+        "ConsentGranularity",
+        "IHDInfo",
+        "SMSO",
+        "SSCandProfileClass"
+      ],
+      "catalogueEventCodes": [
         "ConsentGranularity",
         "IHDInfo",
         "SMSO",
@@ -58436,8 +58442,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "IHDInfo": {
           "schemaRef": "IF-026-IHDInfo",
@@ -59001,8 +59007,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SMSO": {
           "schemaRef": "IF-026-SMSO",
@@ -59560,8 +59566,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SSCandProfileClass": {
           "schemaRef": "IF-026-SSCandProfileClass",
@@ -60150,21 +60156,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConsentGranularity",
-        "IHDInfo",
-        "SMSO",
-        "SSCandProfileClass"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -60209,6 +60209,9 @@
         }
       ],
       "eventCodes": [
+        "ConsumptionAmendment"
+      ],
+      "catalogueEventCodes": [
         "ConsumptionAmendment"
       ],
       "technicalVariants": {
@@ -60801,18 +60804,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConsumptionAmendment"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -60876,6 +60876,9 @@
         }
       ],
       "eventCodes": [
+        "ConsumptionAmendment"
+      ],
+      "catalogueEventCodes": [
         "ConsumptionAmendment"
       ],
       "technicalVariants": {
@@ -61518,18 +61521,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConsumptionAmendment"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -61619,6 +61619,10 @@
       "eventCodes": [
         "MSApp",
         "DSApp"
+      ],
+      "catalogueEventCodes": [
+        "DSApp",
+        "MSApp"
       ],
       "technicalVariants": {
         "MSApp": {
@@ -62174,8 +62178,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSApp": {
           "schemaRef": "IF-031-DSApp",
@@ -62826,19 +62830,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSApp",
-        "MSApp"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -63002,6 +63002,10 @@
         "checkedDate": "2026-09-14",
         "scope": "Event-code spelling only; routing, conditionality and rejection applicability remain subject to EMDS verification."
       },
+      "catalogueEventCodes": [
+        "DSAppInitialResp",
+        "MSAppInitialResp"
+      ],
       "technicalVariants": {
         "MSAppInitialResp": {
           "schemaRef": "IF-032-MSAppInitialResp",
@@ -63607,8 +63611,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppInitialResp": {
           "schemaRef": "IF-032-DSAppInitialResp",
@@ -64310,19 +64314,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSAppInitialResp",
-        "MSAppInitialResp"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -64434,6 +64434,10 @@
       "eventCodes": [
         "MSAppSPRequest",
         "DSAppSPRequest"
+      ],
+      "catalogueEventCodes": [
+        "DSAppSPRequest",
+        "MSAppSPRequest"
       ],
       "technicalVariants": {
         "MSAppSPRequest": {
@@ -66502,8 +66506,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppSPRequest": {
           "schemaRef": "IF-033-DSAppSPRequest",
@@ -68667,19 +68671,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSAppSPRequest",
-        "MSAppSPRequest"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -68739,6 +68739,11 @@
       "eventCodes": [
         "MSAppSPResponse",
         "DSAppSPResponse",
+        "SDS-MDRUpdate"
+      ],
+      "catalogueEventCodes": [
+        "DSAppSPResponse",
+        "MSAppSPResponse",
         "SDS-MDRUpdate"
       ],
       "technicalVariants": {
@@ -69390,8 +69395,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppSPResponse": {
           "schemaRef": "IF-034-DSAppSPResponse",
@@ -70286,8 +70291,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SDS-MDRUpdate": {
           "schemaRef": "IF-034-SDS-MDRUpdate",
@@ -70851,20 +70856,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSAppSPResponse",
-        "MSAppSPResponse",
-        "SDS-MDRUpdate"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -70943,6 +70943,17 @@
         "IMS-SendMTD",
         "SDS-MDROutcome",
         "DCC-MDROutcome"
+      ],
+      "catalogueEventCodes": [
+        "DCC-MDROutcome",
+        "DSAppAccepted",
+        "DSAppLapsed",
+        "DSAppRejected",
+        "IMS-SendMTD",
+        "MSAppAccepted",
+        "MSAppLapsed",
+        "MSAppRejected",
+        "SDS-MDROutcome"
       ],
       "technicalVariants": {
         "MSAppAccepted": {
@@ -71593,8 +71604,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MSAppRejected": {
           "schemaRef": "IF-035-MSAppRejected",
@@ -72244,8 +72255,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MSAppLapsed": {
           "schemaRef": "IF-035-MSAppLapsed",
@@ -72895,8 +72906,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppAccepted": {
           "schemaRef": "IF-035-DSAppAccepted",
@@ -73699,8 +73710,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppRejected": {
           "schemaRef": "IF-035-DSAppRejected",
@@ -74446,8 +74457,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppLapsed": {
           "schemaRef": "IF-035-DSAppLapsed",
@@ -75193,8 +75204,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "IMS-SendMTD": {
           "schemaRef": "IF-035-IMS-SendMTD",
@@ -76089,8 +76100,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SDS-MDROutcome": {
           "schemaRef": "IF-035-SDS-MDROutcome",
@@ -76704,8 +76715,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DCC-MDROutcome": {
           "schemaRef": "IF-035-DCC-MDROutcome",
@@ -77303,26 +77314,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DCC-MDROutcome",
-        "DSAppAccepted",
-        "DSAppLapsed",
-        "DSAppRejected",
-        "IMS-SendMTD",
-        "MSAppAccepted",
-        "MSAppLapsed",
-        "MSAppRejected",
-        "SDS-MDROutcome"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -77457,6 +77457,10 @@
       ],
       "notes": [
         "Contains B028_DomPremiseIndicator; used for the incoming party in COS."
+      ],
+      "catalogueEventCodes": [
+        "DSAppActive",
+        "MSAppActive"
       ],
       "technicalVariants": {
         "MSAppActive": {
@@ -79250,8 +79254,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSAppActive": {
           "schemaRef": "IF-036-DSAppActive",
@@ -81172,19 +81176,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSAppActive",
-        "MSAppActive"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -81238,6 +81238,12 @@
         "DSDeApp",
         "MSDeAppUpdate",
         "DSDeAppUpdate"
+      ],
+      "catalogueEventCodes": [
+        "DSDeApp",
+        "DSDeAppUpdate",
+        "MSDeApp",
+        "MSDeAppUpdate"
       ],
       "technicalVariants": {
         "MSDeApp": {
@@ -81906,8 +81912,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSDeApp": {
           "schemaRef": "IF-037-DSDeApp",
@@ -82575,8 +82581,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MSDeAppUpdate": {
           "schemaRef": "IF-037-MSDeAppUpdate",
@@ -83097,8 +83103,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSDeAppUpdate": {
           "schemaRef": "IF-037-DSDeAppUpdate",
@@ -83619,21 +83625,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSDeApp",
-        "DSDeAppUpdate",
-        "MSDeApp",
-        "MSDeAppUpdate"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -83678,6 +83678,12 @@
         "DirectContractMSAdd",
         "DirectContractDSAdd",
         "DirectContractDSRemove",
+        "DirectContractMSRemove"
+      ],
+      "catalogueEventCodes": [
+        "DirectContractDSAdd",
+        "DirectContractDSRemove",
+        "DirectContractMSAdd",
         "DirectContractMSRemove"
       ],
       "technicalVariants": {
@@ -84160,8 +84166,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DirectContractDSAdd": {
           "schemaRef": "IF-038-DirectContractDSAdd",
@@ -84642,8 +84648,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DirectContractDSRemove": {
           "schemaRef": "IF-038-DirectContractDSRemove",
@@ -85077,8 +85083,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DirectContractMSRemove": {
           "schemaRef": "IF-038-DirectContractMSRemove",
@@ -85512,21 +85518,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DirectContractDSAdd",
-        "DirectContractDSRemove",
-        "DirectContractMSAdd",
-        "DirectContractMSRemove"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -85575,6 +85575,12 @@
         "DirectContractMSAdd",
         "DirectContractDSAdd",
         "DirectContractDSRemove",
+        "DirectContractMSRemove"
+      ],
+      "catalogueEventCodes": [
+        "DirectContractDSAdd",
+        "DirectContractDSRemove",
+        "DirectContractMSAdd",
         "DirectContractMSRemove"
       ],
       "technicalVariants": {
@@ -86107,8 +86113,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DirectContractDSAdd": {
           "schemaRef": "IF-039-DirectContractDSAdd",
@@ -86639,8 +86645,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DirectContractDSRemove": {
           "schemaRef": "IF-039-DirectContractDSRemove",
@@ -87124,8 +87130,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DirectContractMSRemove": {
           "schemaRef": "IF-039-DirectContractMSRemove",
@@ -87609,21 +87615,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DirectContractDSAdd",
-        "DirectContractDSRemove",
-        "DirectContractMSAdd",
-        "DirectContractMSRemove"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -87661,6 +87661,9 @@
         }
       ],
       "eventCodes": [
+        "AnnualConsumption"
+      ],
+      "catalogueEventCodes": [
         "AnnualConsumption"
       ],
       "technicalVariants": {
@@ -88163,18 +88166,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "AnnualConsumption"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -88235,6 +88235,18 @@
       ],
       "notes": [
         "Routing rules updated for IR8.8 / MHHS-DIN-1172."
+      ],
+      "catalogueEventCodes": [
+        "DSEstimate",
+        "ReadingCOR",
+        "ReadingCOS",
+        "ReadingEnergisationChg",
+        "ReadingInstl",
+        "ReadingOnSite",
+        "ReadingOverride",
+        "ReadingRemv",
+        "ReadingRemote",
+        "SupplierAgreedCOS"
       ],
       "technicalVariants": {
         "ReadingRemote": {
@@ -88897,8 +88909,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingRemv": {
           "schemaRef": "IF-041-Payload",
@@ -89560,8 +89572,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingInstl": {
           "schemaRef": "IF-041-Payload",
@@ -90223,8 +90235,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingEnergisationChg": {
           "schemaRef": "IF-041-Payload",
@@ -90886,8 +90898,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingCOR": {
           "schemaRef": "IF-041-Payload",
@@ -91549,8 +91561,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingOnSite": {
           "schemaRef": "IF-041-Payload",
@@ -92212,8 +92224,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingCOS": {
           "schemaRef": "IF-041-Payload",
@@ -92875,8 +92887,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "DSEstimate": {
           "schemaRef": "IF-041-Payload",
@@ -93538,8 +93550,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "SupplierAgreedCOS": {
           "schemaRef": "IF-041-Payload",
@@ -94201,8 +94213,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ReadingOverride": {
           "schemaRef": "IF-041-Payload",
@@ -94864,27 +94876,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "DSEstimate",
-        "ReadingCOR",
-        "ReadingCOS",
-        "ReadingEnergisationChg",
-        "ReadingInstl",
-        "ReadingOnSite",
-        "ReadingOverride",
-        "ReadingRemv",
-        "ReadingRemote",
-        "SupplierAgreedCOS"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -94922,6 +94922,9 @@
         }
       ],
       "eventCodes": [
+        "ConnectionTypeChange"
+      ],
+      "catalogueEventCodes": [
         "ConnectionTypeChange"
       ],
       "technicalVariants": {
@@ -95436,18 +95439,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConnectionTypeChange"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -95489,6 +95489,9 @@
         }
       ],
       "eventCodes": [
+        "MarketSegmentChange"
+      ],
+      "catalogueEventCodes": [
         "MarketSegmentChange"
       ],
       "technicalVariants": {
@@ -96052,18 +96055,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MarketSegmentChange"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -96105,6 +96105,12 @@
         "ConsentGranularityInvalid",
         "NoMSAppointed",
         "NoDSAppointed"
+      ],
+      "catalogueEventCodes": [
+        "ConsentGranularityInvalid",
+        "InvalidMarketSegment",
+        "NoDSAppointed",
+        "NoMSAppointed"
       ],
       "technicalVariants": {
         "InvalidMarketSegment": {
@@ -96575,8 +96581,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "ConsentGranularityInvalid": {
           "schemaRef": "IF-045-Payload",
@@ -97046,8 +97052,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "NoMSAppointed": {
           "schemaRef": "IF-045-Payload",
@@ -97517,8 +97523,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "NoDSAppointed": {
           "schemaRef": "IF-045-Payload",
@@ -97988,21 +97994,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ConsentGranularityInvalid",
-        "InvalidMarketSegment",
-        "NoDSAppointed",
-        "NoMSAppointed"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -98040,6 +98040,9 @@
         }
       ],
       "eventCodes": [
+        "ISD"
+      ],
+      "catalogueEventCodes": [
         "ISD"
       ],
       "technicalVariants": {
@@ -98596,18 +98599,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "ISD"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -98676,6 +98676,11 @@
         "MPANCreation",
         "MPStatusChange",
         "GreenDeal"
+      ],
+      "catalogueEventCodes": [
+        "GreenDeal",
+        "MPANCreation",
+        "MPStatusChange"
       ],
       "technicalVariants": {
         "MPANCreation": {
@@ -99589,8 +99594,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MPStatusChange": {
           "schemaRef": "IF-050-MPStatusChange",
@@ -100101,8 +100106,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "GreenDeal": {
           "schemaRef": "IF-050-GreenDeal",
@@ -100582,20 +100587,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "GreenDeal",
-        "MPANCreation",
-        "MPStatusChange"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -100623,6 +100623,9 @@
         "checkedDate": "2026-09-14",
         "scope": "Endpoint/event existence only."
       },
+      "catalogueEventCodes": [
+        "EESRefresh"
+      ],
       "technicalVariants": {
         "EESRefresh": {
           "schemaRef": "IF-051-Payload",
@@ -102568,18 +102571,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "EESRefresh"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -102645,6 +102645,9 @@
         }
       ],
       "eventCodes": [
+        "MDRStart"
+      ],
+      "catalogueEventCodes": [
         "MDRStart"
       ],
       "technicalVariants": {
@@ -103562,18 +103565,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MDRStart"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -103643,6 +103643,9 @@
         }
       ],
       "eventCodes": [
+        "MDRStartResponse"
+      ],
+      "catalogueEventCodes": [
         "MDRStartResponse"
       ],
       "technicalVariants": {
@@ -104610,18 +104613,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MDRStartResponse"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -104672,6 +104672,9 @@
         "checkedDate": "2026-09-14",
         "scope": "Event-code correction only; routing and optionality remain subject to EMDS verification."
       },
+      "catalogueEventCodes": [
+        "MDRStop"
+      ],
       "technicalVariants": {
         "MDRStop": {
           "schemaRef": "IF-063-Payload",
@@ -105194,18 +105197,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MDRStop"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -105255,6 +105255,9 @@
         }
       ],
       "eventCodes": [
+        "MDRConsumption"
+      ],
+      "catalogueEventCodes": [
         "MDRConsumption"
       ],
       "technicalVariants": {
@@ -105924,18 +105927,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MDRConsumption"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     },
     {
@@ -105989,6 +105989,12 @@
         "MDRInstantaneous",
         "MDRTOU",
         "MDRConsumption"
+      ],
+      "catalogueEventCodes": [
+        "MDRConsumption",
+        "MDRInstantaneous",
+        "MDRTOU",
+        "ReadingRemote"
       ],
       "technicalVariants": {
         "ReadingRemote": {
@@ -106582,8 +106588,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MDRInstantaneous": {
           "schemaRef": "IF-065-MDRInstantaneous",
@@ -107049,8 +107055,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MDRTOU": {
           "schemaRef": "IF-065-MDRTOU",
@@ -107546,8 +107552,8 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         },
         "MDRConsumption": {
           "schemaRef": "IF-065-MDRConsumption",
@@ -108043,21 +108049,15 @@
             }
           },
           "status": "swagger-verified",
-          "label": "Elexon 2.2.1",
-          "sourceNote": "Imported from Elexon OpenAPI 2.2.1, checked 2026-09-15. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
+          "label": "Elexon 2.3.1",
+          "sourceNote": "Imported from Elexon OpenAPI 2.3.1, checked 2026-12-11. JSON property presence and nullability are separate from catalogue M/O/C. Published schema does not establish release activation."
         }
       },
-      "catalogueEventCodes": [
-        "MDRConsumption",
-        "MDRInstantaneous",
-        "MDRTOU",
-        "ReadingRemote"
-      ],
       "technicalSource": {
-        "version": "2.2.1",
-        "checkedDate": "2026-09-15",
-        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-        "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+        "version": "2.3.1",
+        "checkedDate": "2026-12-11",
+        "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+        "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
       }
     }
   ],
@@ -108070,18 +108070,18 @@
     "historicalSource": "MHHS Programme DES138 Interface Catalogue",
     "historicalVersion": "v5.8.8",
     "auditDate": "2026-09-14",
-    "currentTechnicalReference": "Elexon DIP API documentation v2.2.1",
+    "currentTechnicalReference": "Elexon DIP API documentation v2.3.1",
     "verificationScope": "Exact technical structures and published constraints imported; historical business definitions and routing are not recertified.",
     "payloadKeyModel": "Block-scoped payloadKeys are canonical where present; item-level payloadKey is retained as historical/general provenance because one global key is insufficient for all contexts.",
     "upcomingReleasePolicy": "Future/release-dependent changes are held in upcomingChanges and are not applied to current live definitions until effective/release evidence is confirmed.",
     "dipDisplayModel": "Generated event-specific trees from the pinned Elexon OpenAPI specification; historical composition retained as catalogue provenance.",
-    "dipStructureCheckedDate": "2026-09-15",
+    "dipStructureCheckedDate": "2026-12-11",
     "dipStructurePrimarySource": "Elexon dip-api-documentation Interfaces-EventCodes Swagger; Elexon examples used only as secondary cross-checks.",
     "reconciliation": {
-      "version": "2.2.1",
-      "checkedDate": "2026-09-15",
-      "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-      "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+      "version": "2.3.1",
+      "checkedDate": "2026-12-11",
+      "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+      "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
     }
   },
   "upcomingChanges": [

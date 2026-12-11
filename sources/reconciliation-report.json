@@ -1,9 +1,9 @@
 {
   "source": {
-    "version": "2.2.1",
-    "checkedDate": "2026-09-15",
-    "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.2.1-resolved.json",
-    "sha256": "7d071b6ebba110ac6662fe235e75c4f3add1b33552347c5accabdd5968e87f9b"
+    "version": "2.3.1",
+    "checkedDate": "2026-12-11",
+    "url": "https://dip-api-documentation.elexon.co.uk/api-specs/api-spec-2.3.1-resolved.json",
+    "sha256": "42db6074b564d2f792b1fff035cc4cad1ddce6004abc32192f7c64e8880372ed"
   },
   "interfaces": [
     {
@@ -126,12 +126,8 @@
         "ActivePowerDefaulted",
         "ConsumptionRequestRejected"
       ],
-      "addedEvents": [
-        "ConsumptionRequestRejected"
-      ],
-      "catalogueOnlyEvents": [
-        "ReplayRequestRejected"
-      ]
+      "addedEvents": [],
+      "catalogueOnlyEvents": []
     },
     {
       "id": "IF-018/PUB-018",
@@ -466,38 +462,7 @@
       "catalogueOnlyEvents": []
     }
   ],
-  "exampleUpdates": [
-    {
-      "id": "DI-090",
-      "before": "01",
-      "after": "A",
-      "reason": "Previous example 01 is outside the published one-character enum."
-    },
-    {
-      "id": "DI-128",
-      "before": "N345A",
-      "after": "999",
-      "reason": "Previous example N345A exceeds maxLength 3. Published numeric example 999 is represented as a string to match the declared type."
-    },
-    {
-      "id": "DI-082",
-      "before": "2020-02-08T00:30:00Z",
-      "after": "2020-02-08T00:30:00+00:00",
-      "reason": "Expanded UTC suffix to satisfy published DateTime length 25 without changing the instant."
-    },
-    {
-      "id": "DI-101",
-      "before": "2020-02-08T00:00:00Z",
-      "after": "2020-02-08T00:00:00+00:00",
-      "reason": "Expanded UTC suffix to satisfy published DateTime length 25 without changing the instant."
-    },
-    {
-      "id": "DI-992",
-      "before": "1.0.0",
-      "after": "011",
-      "reason": "Replaced historical 1.0.0 example with a published version. Actual permitted version remains interface-specific (including 001 for IF-051)."
-    }
-  ],
+  "exampleUpdates": [],
   "unmappedFields": [
     {
       "path": "CustomBlock.B010.incomingMeteringServiceDIPID",
