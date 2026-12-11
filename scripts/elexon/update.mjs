@@ -24,7 +24,7 @@ export function discoverVersions(text) {
 }
 async function download(url) {
   const u=new URL(url);
-  if(u.protocol!=='https:' || !['dip-api-documentation.elexon.co.uk','api.github.com'].includes(u.hostname))throw Error('Unapproved source host');
+  if(u.protocol!=='https:' || !['dip-api-documentation.elexon.co.uk','api.github.com','raw.githubusercontent.com'].includes(u.hostname))throw Error('Unapproved source host');
   const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(30000),headers:{'User-Agent':'DIPScope-source-check'}});
   if(!response.ok)throw Error(`Source request failed (${response.status}): ${url}`);
   if(Number(response.headers.get('content-length'))>20000000)throw Error('Source exceeds size limit');
@@ -32,7 +32,11 @@ async function download(url) {
   for await(const chunk of response.body){size+=chunk.length;if(size>20000000)throw Error('Source exceeds size limit');chunks.push(chunk);}
   return Buffer.concat(chunks).toString('utf8');
 }
-export async function fetchSources() {
+export function gitBlobSha(raw) {
+  const bytes=Buffer.isBuffer(raw)?raw:Buffer.from(raw,'utf8');
+  return createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
+}
+export async function fetchSources(previousWatch) {
   const html=await download(portal+'/');
   const assets=[...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/g)].map(m=>new URL(m[1],portal)).filter(u=>u.origin===portal&&u.pathname.startsWith('/assets/')&&u.pathname.endsWith('.js'));
   if(!assets.length || assets.length>8)throw Error('Portal layout changed; specification discovery needs review');
@@ -43,10 +47,13 @@ export async function fetchSources() {
   const version=versions.at(-1),url=portal+`/api-specs/api-spec-${version}-resolved.json`;
   const raw=await download(url),spec=JSON.parse(raw);
   if(spec.info?.version!==version)throw Error('Discovered version and downloaded version disagree');
-  const tree=JSON.parse(await download('https://api.github.com/repos/elexon-data/dip-api-documentation/git/trees/main?recursive=1'));
-  if(tree.truncated || !tree.tree)throw Error('Incomplete upstream GitHub tree');
-  const files=Object.fromEntries(tree.tree.filter(e=>e.type==='blob' && /^[^/]+-unresolved\.yaml$/.test(e.path)).map(e=>[e.path,e.sha]).sort());
-  if(Object.keys(files).length<5)throw Error('Upstream GitHub source layout changed');
+  const trackedPaths=Object.keys(previousWatch?.files||{}).filter(file=>/^[^/]+-unresolved\.yaml$/.test(file)).sort();
+  if(trackedPaths.length<5)throw Error('Pinned upstream GitHub YAML manifest is missing or incomplete');
+  const files=Object.fromEntries(await Promise.all(trackedPaths.map(async file=>{
+    const sourceUrl=`https://raw.githubusercontent.com/elexon-data/dip-api-documentation/main/${file}`;
+    try{return [file,gitBlobSha(await download(sourceUrl))];}
+    catch(error){if(error.message.includes('Source request failed (404)'))return [file,'missing'];throw error;}
+  })));
   return {raw,url,watch:{repository:'elexon-data/dip-api-documentation',files}};
 }
 export function preflight(spec,data) {
@@ -141,11 +148,11 @@ export async function runUpdate({root=defaultRoot,fixture}={}) {
   const oldData=read(path.join(root,'interfaceData.json'));
   const baselineRaw=fs.readFileSync(path.join(root,'sources/elexon-current.json'));
   assert.equal(hash(baselineRaw),oldData._catalogueMeta.reconciliation.sha256,'Pinned source and current website data disagree');
-  const sources=fixture || await fetchSources();
+  const oldWatch=read(path.join(root,'sources/elexon-upstream.json'));
+  const sources=fixture || await fetchSources(oldWatch);
   const next=JSON.parse(sources.raw);
   if(versionCompare(next.info?.version || '0.0.0',before.info.version)<0)throw Error('Refusing a specification downgrade');
   const changed=hash(sources.raw)!==hash(baselineRaw);
-  const oldWatch=read(path.join(root,'sources/elexon-upstream.json'));
   const githubChanged=stable(oldWatch.files)!==stable(sources.watch.files);
   let stage,after;
   if(changed)({stage,after}=await buildCandidate(root,sources.raw,sources.url,date));

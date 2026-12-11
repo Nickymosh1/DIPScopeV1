@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
-import {buildCandidate,runUpdate,discoverVersions,preflight,hash} from './update.mjs';
+import {buildCandidate,runUpdate,discoverVersions,preflight,hash,gitBlobSha} from './update.mjs';
 delete process.env.GITHUB_OUTPUT;
 delete process.env.GITHUB_STEP_SUMMARY;
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
@@ -13,6 +13,7 @@ const data=JSON.parse(fs.readFileSync(path.join(root,'interfaceData.json')));
 const watch=JSON.parse(fs.readFileSync(path.join(root,'sources/elexon-upstream.json')));
 const url=data._catalogueMeta.reconciliation.url;
 assert.deepEqual(discoverVersions('api-spec-2.9.0-resolved.yaml api-spec-2.10.0-resolved.json api-spec-3.0.0-preview-resolved.yaml'),['2.9.0','2.10.0']);
+assert.equal(gitBlobSha(Buffer.from('test\n')),'9daeafb9864cf43055ae93beb0afd6c7d144bfa4');
 function fixtureRoot(){
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'dipscope-test-'));
   for(const sub of ['sources','js'])fs.mkdirSync(path.join(dir,sub));
