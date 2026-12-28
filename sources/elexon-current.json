@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "version": "2.2.1",
+    "version": "2.3.1",
     "title": "DIP - Send Messages & Receive Publications",
-    "description": "Latest release 2.2.1 <br><br> __DIP APIs for sending & recieving MHHS TOM messages and reports__ <br><br>Supported interfaces -<br><br> -           Channel-001    Notification of Change of Supplier **<br> -           Channel-002    Registration Update to Supplier (COS Gain) **<br> -           Channel-003    Notification of Migration and De-Appointment (Migration)<br> -           Channel-004    Comms Hub Information <br> -           Channel-005    Metering Service MTD Updates to Registration<br> -           Channel-006    Registration Service Notification of MTD Updates<br> -           Channel-007    Change of Energisation Status Outcome<br> -           Channel-008    Registration Service Notification of Change of Energisation Status<br> -           Channel-009    Registration Service Notification of Disconnection<br> -           Channel-013    MDS Defaults Applied <br> -           Channel-014    Rejected Consumption Data Submission<br> -           Channel-015    Request Historic Consumption Replay (ADV Sites only)<br> -           Channel-016    HH Consumption History Replay  (ADV Sites only)<br> -           Channel-018    Notification of Registration Data Item Changes<br> -           Channel-019    Maintain MPAN Relationships<br> -           Channel-020    Maintain MPAN Relationship Response<br> -           Channel-021    UTC Settlement Period Consumption Data<br> -           Channel-022    LSS Period Data<br> -           Channel-023    LSS Totals Data<br> -           Channel-024    Supplier Advisory Notification to DS<br> -           Channel-025    Supplier Updates to Registration<br> -           Channel-026    Registration Service Notification of Supplier Data Chg<br> -           Channel-027    Consumption Amendment Request<br> -           Channel-028    Consumption Amendment Request Response<br> -           Channel-030    Correlated MPAN Activity<br> -           Channel-031    Supplier Service Provider Appointment Request<br> -           Channel-032    Supplier Service Provider Appointment Request Response<br> -           Channel-033    Registration Service Request for Service Appointment<br> -           Channel-034    Service Provider Appointment Request Response<br> -           Channel-035    Registration Service Appointment Status Notification<br> -           Channel-036    Registration Service Notification of Service Appointment & Supporting Info<br> -           Channel-037    Registration Service Notification of Service De-Appointment<br> -           Channel-038    Customer Direct Contract Advisory<br> -           Channel-039    Customer Direct Contract Advisory Response<br> -           Channel-040    Notification of ECS Annual Consumption<br> -           Channel-041    Cumulative Meter Reading<br> -           Channel-042    Customer Name Information<br> -           Channel-043    Registration Service Notification of Change of Connection Type<br> -           Channel-044    Registration Service Notification of Change of Segment<br> -           Channel-045    Registration Service Notification of Invalid Segment or No Agents Appointed<br> -           Channel-047    Notification of the Publication of a Downloadable Asset<br> -           Channel-050    EES Exclusive Updates<br> -           Channel-051    EES Refresh<br><br> **New for IR7 - CR023 MDR Reports**<br><br> -           Channel-061    MDR Start Request<br> -           Channel-062    MDR Start Request Response<br> -           Channel-063    MDR Stop Request<br> -           Channel-064    MDR Provide Consumption<br> -           Channel-065    MDR Request/Provide Meter Reading<br> <br> **ECS Reports**<br><br> -           REP-002   LDSO report for DUoS (LDSO) – aggregated data **<br> -           REP-002A  Embedded Network report for DUoS – aggregated data<br> -           REP-002B  LDSO report for DUoS (Supplier)– aggregated data<br> -           REP-003   BM Unit Allocated Demand Volumes to Market Participants<br> -           REP-003A  Aggregated BM Unit Allocated Demand Volumes to Market Participants<br> -           REP-004   Supplier Deemed Take Report<br> -           REP-006   Aggregated Uncorrected volumes by CCC to Market Participants<br> -           REP-007   VAS Exception Report to Suppliers and BSCCo<br> -           REP-008   MDS Exception Report to LDSOs<br> -           REP-009   EMRS Report for Suppliers<br><br> New reports introduced for e-billing of site-specific DUoS <br><br> -           REP-900   LDSO E-bill Distribution Invoice I<br> -           REP-901   LDSO E-bill Distribution Invoice II<br> <br> New for IR7.2 - DIP Message Validation APIs - see DIP Message Validation Endpoints Section below <br><br> ** examples available in post /dip-channel/{id}<br> any comments please relay to DIPManager@elexon.co.uk"
+    "description": "Latest release 2.3.1\n\n**DIP Open API Definitions**\n\n- Sending Messages and reports\n- Webhook specification for receiving messages and reports\n- Sending Status Messages\n- Webhook specification for receiving status messages\n- Replay Messages\n- Requeue Messages\n- Replay Status Messages\n- Requeue Status Messages\n- Message Delivery Status - see DIP Message Delivery Status section below\n- Message Validation APIs - see DIP Message Validation Endpoints section below\n\n**Replay and requeue versions (2.3.1)**\n\nReplay Messages and Requeue Messages are available in two versions:\n\n| Version | Paths | Behaviour |\n|---|---|---|\n| v2 | `/v2/dip-channel/{id}/replay/{recipient-id}`<br>`/v2/dip-channel/{id}/requeue/{recipient-id}` | Replay pages large results with HTTP 206 and a continuation token. Requeue runs as a background job, returns a Requeue ID and is tracked through requeueStatus. |\n| Legacy (deprecated) | `/dip-channel/{id}/replay/{recipient-id}`<br>`/dip-channel/{id}/requeue/{recipient-id}` | Behaviour from releases 2.1.0 and 2.2.1. Replay returns all messages in a single HTTP 200. Requeue returns HTTP 200 with no body. |\n\nThe existing paths keep the legacy behaviour, so existing integrations continue to work without change. New development should use the v2 paths. A retirement date for the legacy behaviour will be announced.\n\nFor more detail on how the APIs work, see the [List of DIP Releases](https://www.elexon.co.uk/data-integration-platform/changes-releases/releases/list-of-dip-releases/).\n\nAny comments please relay to DIPManager@elexon.co.uk\n"
   },
   "servers": [
     {
@@ -17,11 +17,10 @@
   ],
   "paths": {
     "/dip-channel/{id}": {
-      "summary": "DIP Interface Channels",
-      "description": "Represents a single DIP messaging channel. Each interface/publication/report is identified by a 'id'",
       "post": {
         "summary": "Submit a series of Interface messages",
-        "description": "Allows a Market Participant to submit a series of messages on a DIP interface",
+        "x-dip-intro": "Send one or more messages to DIP on an interface channel, identified by its channel id (for example IF-001 or REP-002).",
+        "description": "Allows a Market Participant to submit a series of messages on a DIP interface.\n\nEach interface represents a single DIP messaging channel. Each interface, publication or report is identified by its `id`, used in the path.\n\n**Supported interfaces**\n\n| id | Name |\n|---|---|\n| IF-001 | Notification of Change of Supplier |\n| IF-002 | Registration Update to Supplier (COS Gain) |\n| IF-003 | Notification of Migration and De-Appointment (Migration) |\n| IF-004 | Comms Hub Information |\n| IF-005 | Metering Service MTD Updates to Registration |\n| IF-006 | Registration Service Notification of MTD Updates |\n| IF-007 | Change of Energisation Status Outcome |\n| IF-008 | Registration Service Notification of Change of Energisation Status |\n| IF-009 | Registration Service Notification of Disconnection |\n| IF-013 | MDS Defaults Applied |\n| IF-014 | Rejected Consumption Data Submission |\n| IF-015 | Request Historic Consumption Replay (ADV Sites only) |\n| IF-016 | HH Consumption History Replay  (ADV Sites only) |\n| IF-018 | Notification of Registration Data Item Changes |\n| IF-019 | Maintain MPAN Relationships |\n| IF-020 | Maintain MPAN Relationship Response |\n| IF-021 | UTC Settlement Period Consumption Data |\n| IF-022 | LSS Period Data |\n| IF-023 | LSS Totals Data |\n| IF-024 | Supplier Advisory Notification to DS |\n| IF-025 | Supplier Updates to Registration |\n| IF-026 | Registration Service Notification of Supplier Data Chg |\n| IF-027 | Consumption Amendment Request |\n| IF-028 | Consumption Amendment Request Response |\n| IF-030 | Correlated MPAN Activity |\n| IF-031 | Supplier Service Provider Appointment Request |\n| IF-032 | Supplier Service Provider Appointment Request Response |\n| IF-033 | Registration Service Request for Service Appointment |\n| IF-034 | Service Provider Appointment Request Response |\n| IF-035 | Registration Service Appointment Status Notification |\n| IF-036 | Registration Service Notification of Service Appointment & Supporting Info |\n| IF-037 | Registration Service Notification of Service De-Appointment |\n| IF-038 | Customer Direct Contract Advisory |\n| IF-039 | Customer Direct Contract Advisory Response |\n| IF-040 | Notification of ECS Annual Consumption |\n| IF-041 | Cumulative Meter Reading |\n| IF-042 | Customer Name Information |\n| IF-043 | Registration Service Notification of Change of Connection Type |\n| IF-044 | Registration Service Notification of Change of Segment |\n| IF-045 | Registration Service Notification of Invalid Segment or No Agents Appointed |\n| IF-047 | Notification of the Publication of a Downloadable Asset |\n| IF-050 | EES Exclusive Updates |\n| IF-051 | EES Refresh |\n\n**MDR Reports**\n\n| id | Name |\n|---|---|\n| IF-061 | MDR Start Request |\n| IF-062 | MDR Start Request Response |\n| IF-063 | MDR Stop Request |\n| IF-064 | MDR Provide Consumption |\n| IF-065 | MDR Request/Provide Meter Reading |\n\n**ECS Reports**\n\n| id | Name |\n|---|---|\n| REP-002 | LDSO report for DUoS (LDSO) – aggregated data |\n| REP-002A | Embedded Network report for DUoS – aggregated data |\n| REP-002B | LDSO report for DUoS (Supplier) – aggregated data |\n| REP-003 | BM Unit Allocated Demand Volumes to Market Participants |\n| REP-003A | Aggregated BM Unit Allocated Demand Volumes to Market Participants |\n| REP-004 | Supplier Deemed Take Report |\n| REP-006 | Aggregated Uncorrected volumes by CCC to Market Participants |\n| REP-007 | VAS Exception Report to Suppliers and BSCCo |\n| REP-008 | MDS Exception Report to LDSOs |\n| REP-009 | EMRS Report for Suppliers |\n\nNew reports introduced for e-billing of site-specific DUoS:\n\n| id | Name |\n|---|---|\n| REP-900 | LDSO E-bill Distribution Invoice I |\n| REP-901 | LDSO E-bill Distribution Invoice II |\n",
         "operationId": "sendMessage",
         "tags": [
           "DIP Message Channel"
@@ -233,6 +232,7 @@
     "/dip-channel/{id}/pubconfig/{recipient-id}": {
       "post": {
         "summary": "Configure DIP Channel Publication",
+        "x-dip-intro": "Set up the webhook DIP uses to deliver a channel's publications to you.",
         "description": "Allows a Market Participant to configure the output channel",
         "operationId": "configurePublication",
         "tags": [
@@ -391,7 +391,9 @@
       },
       "delete": {
         "summary": "Delete existing Publication configuration",
+        "x-dip-intro": "Remove your webhook for a channel's publications.",
         "description": "Delete an exisiting webhook for a publication",
+        "operationId": "delete-dip-channel-id-pubconfig-recipient-id",
         "tags": [
           "DIP Channel Publication Configuration"
         ],
@@ -425,11 +427,12 @@
         }
       }
     },
-    "/dip-channel/{id}/replay/{recipient-id}": {
+    "/v2/dip-channel/{id}/replay/{recipient-id}": {
       "post": {
-        "summary": "Replay messages from a DIP Channel Publication",
-        "description": "Allows a Market Participant to replay messages messages returned in the API call (cf. requeue)",
-        "operationId": "replayPublication",
+        "summary": "Replay messages from a DIP Channel Publication (v2)",
+        "x-dip-intro": "Get previously sent messages back directly in the response. Large sets are paged using HTTP 206 and a continuation token.",
+        "description": "The Replay endpoint lets a caller request retransmission of previously sent messages for a given recipient.\nReplayed messages are returned synchronously, directly in the body of the API response — there is no separate polling endpoint or asynchronous job to check.\n\nWhere the full set of replayed messages is small enough to fit in a single response, the API returns HTTP 200 and the response contains everything that was requested.\nNo further action is needed, and the replay operation is complete.\n\nWhere the volume of messages is too large to return in one response, the API paginates automatically.\nEach paged response holds up to 200 payloads, made up of two pages of 100, and a continuation token is returned along with the data.\nThere is a 10 second budget per page.\nIf the second page cannot be retrieved within 10 seconds, the response returns only the first 100 payloads.\n\nWhenever more messages remain, the status code is set to HTTP 206 (Partial Content), and the X-Continuation-Token header is included on that response.\nThe caller reads this token and sends it back as a request header, also named X-Continuation-Token, on the next call to the same endpoint.\nThat next call returns the following tranche of messages, again as either a 200 (if that tranche completes the replay) or a 206 with a fresh continuation token (if more remains).\n\n**Changed in 2.3.1:** this behaviour is served at `/v2`. The existing path `/dip-channel/{id}/replay/{recipient-id}` keeps the previous behaviour, with all messages returned in a single 200 response.\n",
+        "operationId": "replayPublicationV2",
         "tags": [
           "DIP Channel Replay/Requeue"
         ],
@@ -514,11 +517,12 @@
         }
       }
     },
-    "/dip-channel/{id}/requeue/{recipient-id}": {
+    "/v2/dip-channel/{id}/requeue/{recipient-id}": {
       "post": {
-        "summary": "Requeue messages on DIP Channel webhook",
-        "description": "Allows a Market Participant to requeue messages on the corresponding DIP Id webhook - reason codes updated for version 2.2.0",
-        "operationId": "requeuePublication",
+        "summary": "Requeue messages on DIP Channel webhook (v2)",
+        "x-dip-intro": "Start a background job that resends previously sent messages to your webhook. Returns a Requeue ID to track its progress.",
+        "description": "Unlike Replay, Requeue is an asynchronous, long-running operation rather than one that returns its results directly in the response body.\nCalling POST /v2/dip-channel/{id}/requeue/{recipient-id} does not requeue the messages there and then; it starts a back-end job and hands control back to the caller immediately with HTTP 202 (Accepted).\n\nThe body of that 202 response contains a Requeue ID, which identifies this specific requeue job and is the caller's only handle on it going forward.\nThe actual requeuing work then happens in the background on the DIP side.\n\nTo find out how that job is progressing, or whether it has finished, the caller polls the GET /dip-channel/{id}/requeueStatus/{recipient-id} endpoint, passing the Requeue ID as the requeue-id query parameter (or omitting it to get the status for all requests for that channel/recipient).\nEach poll returns a snapshot of the job's progress: what percentage is complete, how many transactions are in the batch, how many have been processed so far, and an overall status of Processing, Completed, or Failed.\nThe caller is expected to keep polling – at a reasonable interval, rather than continuously – until status reaches Completed or Failed.\n\n**Changed in 2.3.1:** this behaviour is served at `/v2`. The existing path `/dip-channel/{id}/requeue/{recipient-id}` keeps the previous behaviour, a 200 response with no body.\n",
+        "operationId": "requeuePublicationV2",
         "tags": [
           "DIP Channel Replay/Requeue"
         ],
@@ -588,6 +592,7 @@
     "/dip-channel/{id}/requeueStatus/{recipient-id}": {
       "get": {
         "summary": "Reports on the status of previously submitted requeue requests",
+        "x-dip-intro": "Check the progress of your requeue jobs for a channel.",
         "description": "Reports on the status of previously submitted requeue requests, participants can only submit a new request when the current request completes",
         "operationId": "requeueStatus",
         "tags": [
@@ -664,9 +669,143 @@
         }
       }
     },
+    "/dip-channel/{id}/replay/{recipient-id}": {
+      "post": {
+        "summary": "Replay messages from a DIP Channel Publication (legacy)",
+        "x-dip-intro": "Legacy replay: get previously sent messages back in a single response. Use the v2 endpoint for new development.",
+        "description": "Legacy replay, unchanged from releases 2.1.0 and 2.2.1. All requested messages are returned in a single HTTP 200 response; there is no paging and no continuation token.\n\nExisting integrations on this path continue to work without change.\n\n**Deprecated:** this version is kept so that participants have time to move to `/v2/dip-channel/{id}/replay/{recipient-id}`. A retirement date will be announced.\n",
+        "operationId": "replayPublication",
+        "deprecated": true,
+        "tags": [
+          "DIP Channel Replay/Requeue (legacy)"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MessageChannel"
+          },
+          {
+            "$ref": "#/components/parameters/MessageRecipientId"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureHeader"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureDateHeader"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSHA256Header"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureCertifcateHeader"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MessageRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Replayed Messages",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DIPMessageEgressArray"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StandardResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorised Error"
+          },
+          "403": {
+            "description": "Forbidden"
+          }
+        }
+      }
+    },
+    "/dip-channel/{id}/requeue/{recipient-id}": {
+      "post": {
+        "summary": "Requeue messages on DIP Channel webhook (legacy)",
+        "x-dip-intro": "Legacy requeue: resend previously sent messages to your webhook. Use the v2 endpoint for new development.",
+        "description": "Legacy requeue, unchanged from releases 2.1.0 and 2.2.1. Returns HTTP 200 with no response body; no Requeue ID is returned and progress cannot be tracked through requeueStatus.\n\nExisting integrations on this path continue to work without change.\n\n**Deprecated:** this version is kept so that participants have time to move to `/v2/dip-channel/{id}/requeue/{recipient-id}`. A retirement date will be announced.\n",
+        "operationId": "requeuePublication",
+        "deprecated": true,
+        "tags": [
+          "DIP Channel Replay/Requeue (legacy)"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MessageChannel"
+          },
+          {
+            "$ref": "#/components/parameters/MessageRecipientId"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureHeader"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureDateHeader"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSHA256Header"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureCertifcateHeader"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MessageRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Messages requeued"
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StandardResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorised Error"
+          },
+          "403": {
+            "description": "Forbidden"
+          }
+        }
+      }
+    },
     "/statusmessage": {
       "post": {
         "summary": "Submit a series of status messages",
+        "x-dip-intro": "Send one or more status messages to DIP.",
         "description": "Allows a Market Participant to submit a series of status messages",
         "operationId": "submitStatusMessage",
         "tags": [
@@ -779,6 +918,7 @@
       ],
       "post": {
         "summary": "Webhook to pull a series of status messages",
+        "x-dip-intro": "Set up the webhook DIP uses to deliver status messages to you.",
         "description": "Allows a Market Participant to get a series of status messages",
         "operationId": "postStatusMsgWebhook",
         "tags": [
@@ -917,7 +1057,9 @@
       },
       "delete": {
         "summary": "Delete existing Status Message configuration",
+        "x-dip-intro": "Remove your status message webhook.",
         "description": "Delete an exisiting webhook for Status Messages",
+        "operationId": "delete-statusmessage-config-recipient-id",
         "tags": [
           "Status Messages"
         ],
@@ -963,7 +1105,8 @@
     "/statusmessage/replay/{recipient-id}": {
       "post": {
         "summary": "Replay Status Messages",
-        "description": "Allows a Market Participant to replay status messages",
+        "x-dip-intro": "Get previously sent status messages back directly in the response. Large sets are paged using HTTP 206 and a continuation token.",
+        "description": "The Status Message Replay endpoint lets a caller request retransmission of previously sent status messages for a given recipient.\nReplayed status messages are returned synchronously, directly in the body of the API response — there is no separate polling endpoint or asynchronous job to check.\n\nWhere the full set of replayed status messages is small enough to fit in a single response, the API returns HTTP 200 and the response contains everything that was requested.\nNo further action is needed, and the replay operation is complete.\n\nWhere the volume of status messages is too large to return in one response, the API paginates automatically.\nWhenever more status messages remain, the status code is set to HTTP 206 (Partial Content), and the X-Continuation-Token header is included on that response.\nThe caller reads this token and sends it back as a request header, also named X-Continuation-Token, on the next call to the same endpoint.\nThat next call returns the following tranche of status messages, again as either a 200 (if that tranche completes the replay) or a 206 with a fresh continuation token (if more remains).\n\n**Changed in 2.3.0:** the request body now uses the same filters as Replay Messages. `datetimeFrom` and `datetimeTo` are nullable, and `transactionIDs` (an array of 1 to 100 transaction IDs) replaces the single `transactionID`. The same request body is used by Requeue Status Messages.\n",
         "operationId": "replayStatusMessage",
         "tags": [
           "Status Message Replay/Requeue"
@@ -1078,7 +1221,8 @@
     "/statusmessage/requeue/{recipient-id}": {
       "post": {
         "summary": "Requeue Status Messages",
-        "description": "Allows a Market Participant to requeue status messages",
+        "x-dip-intro": "Start a background job that resends previously sent status messages to your webhook. Returns a Requeue ID to track its progress.",
+        "description": "Unlike Status Message Replay, Status Message Requeue is an asynchronous, long-running operation rather than one that returns its results directly in the response body.\nCalling POST /statusmessage/requeue/{recipient-id} does not requeue the status messages there and then; it starts a back-end job and hands control back to the caller immediately with HTTP 202 (Accepted).\n\nThe body of that 202 response contains a Requeue ID, which identifies this specific requeue job and is the caller's only handle on it going forward.\nThe actual requeuing work then happens in the background on the DIP side.\n\nTo find out how that job is progressing, or whether it has finished, the caller polls the GET /statusmessage/requeueStatus/{recipient-id} endpoint, passing the Requeue ID as the requeue-id query parameter (or omitting it to get the status for all requests for that recipient).\nEach poll returns a snapshot of the job's progress: what percentage is complete, how many transactions are in the batch, how many have been processed so far, and an overall status of Processing, Completed, or Failed.\nThe caller is expected to keep polling – at a reasonable interval, rather than continuously – until status reaches Completed or Failed.\n\n**Changed in 2.3.0:** the request body now uses the same filters as Requeue Messages. `datetimeFrom` and `datetimeTo` are nullable, and `transactionIDs` (an array of 1 to 100 transaction IDs) replaces the single `transactionID`. The same request body is used by Replay Status Messages.\n",
         "operationId": "requeueStatusMessage",
         "tags": [
           "Status Message Replay/Requeue"
@@ -1174,8 +1318,9 @@
     },
     "/statusmessage/requeueStatus/{recipient-id}": {
       "get": {
-        "summary": "Requeue messages on DIP Channel webhook",
-        "description": "Allows a Market Participant to replay messages",
+        "summary": "Reports on the status of previously submitted status message requeue requests",
+        "x-dip-intro": "Check the progress of your status message requeue jobs.",
+        "description": "Reports on the status of previously submitted status message requeue requests, participants can only submit a new request when the current request completes",
         "operationId": "requeueStatusMessageStatus",
         "tags": [
           "Status Message Replay/Requeue"
@@ -1248,11 +1393,12 @@
         }
       }
     },
-    "/dip-channel/{id}/deliveryStatus/{recipient-id}/{message-id}": {
+    "/dip-channel/{id}/deliveryStatus/recipient/{dip-id}/{message-id}": {
       "get": {
-        "summary": "Provides the processing details of the message",
-        "description": "Reports on the status of messages identified by their Sender Unique reference",
-        "operationId": "deliveryStatus",
+        "summary": "Provides the processing details of a message you received",
+        "x-dip-intro": "Look up the processing details of a message sent to you.",
+        "description": "Reports on the delivery status of a message received by the DIP participant identified by dip-id, where the message is identified by its Sender Unique reference",
+        "operationId": "deliveryStatusRecipient",
         "tags": [
           "DIP Message Delivery Status"
         ],
@@ -1261,7 +1407,87 @@
             "$ref": "#/components/parameters/MessageChannel"
           },
           {
-            "$ref": "#/components/parameters/MessageRecipientId"
+            "$ref": "#/components/parameters/DipId"
+          },
+          {
+            "$ref": "#/components/parameters/MessageId"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureHeader"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureDateHeader"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSHA256Header"
+          },
+          {
+            "$ref": "#/components/parameters/CommonSignatureCertifcateHeader"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "DIP Journalling Information",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DIPJournalRecord"
+                }
+              }
+            }
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StandardResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorised Error"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "429": {
+            "description": "Too Many Requests"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          },
+          "502": {
+            "description": "Bad Gateway"
+          },
+          "503": {
+            "description": "Service Unavailable"
+          },
+          "504": {
+            "description": "Gateway Timeout"
+          }
+        }
+      }
+    },
+    "/dip-channel/{id}/deliveryStatus/sender/{dip-id}/{message-id}": {
+      "get": {
+        "summary": "Provides the processing details of a message you sent",
+        "x-dip-intro": "Look up the processing details of a message you sent.",
+        "description": "Reports on the delivery status of a message sent by the DIP participant identified by dip-id, where the message is identified by its Sender Unique reference",
+        "operationId": "deliveryStatusSender",
+        "tags": [
+          "DIP Message Delivery Status"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/MessageChannel"
+          },
+          {
+            "$ref": "#/components/parameters/DipId"
           },
           {
             "$ref": "#/components/parameters/MessageId"
@@ -1332,6 +1558,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-001 and the event code InitialRegistration",
       "post": {
         "summary": "Submit IF-001 with Event Code InitialRegistration message for validation",
+        "x-dip-intro": "Check a single IF-001 InitialRegistration message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-001-InitialRegistration",
         "tags": [
@@ -1395,6 +1622,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-001 and the event code ChangeOfSupplier",
       "post": {
         "summary": "Submit IF-001 with Event Code ChangeOfSupplier message for validation",
+        "x-dip-intro": "Check a single IF-001 ChangeOfSupplier message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-001-ChangeOfSupplier",
         "tags": [
@@ -1458,6 +1686,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-002 and the event code GainMPANInfo",
       "post": {
         "summary": "Submit IF-002 with Event Code GainMPANInfo message for validation",
+        "x-dip-intro": "Check a single IF-002 GainMPANInfo message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-002-GainMPANInfo",
         "tags": [
@@ -1521,6 +1750,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-003 and the event code ReverseMigNotification",
       "post": {
         "summary": "Submit IF-003 with Event Code ReverseMigNotification message for validation",
+        "x-dip-intro": "Check a single IF-003 ReverseMigNotification message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-003-ReverseMigNotification",
         "tags": [
@@ -1584,6 +1814,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-003 and the event code MSDeAppRM",
       "post": {
         "summary": "Submit IF-003 with Event Code MSDeAppRM message for validation",
+        "x-dip-intro": "Check a single IF-003 MSDeAppRM message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-003-MSDeAppRM",
         "tags": [
@@ -1647,6 +1878,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-003 and the event code DSDeAppRM",
       "post": {
         "summary": "Submit IF-003 with Event Code DSDeAppRM message for validation",
+        "x-dip-intro": "Check a single IF-003 DSDeAppRM message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-003-DSDeAppRM",
         "tags": [
@@ -1710,6 +1942,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-004 and the event code CommsHubInfo",
       "post": {
         "summary": "Submit IF-004 with Event Code CommsHubInfo message for validation",
+        "x-dip-intro": "Check a single IF-004 CommsHubInfo message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-004-CommsHubInfo",
         "tags": [
@@ -1773,6 +2006,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-005 and the event code MeterInstall",
       "post": {
         "summary": "Submit IF-005 with Event Code MeterInstall message for validation",
+        "x-dip-intro": "Check a single IF-005 MeterInstall message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-005-MeterInstall",
         "tags": [
@@ -1836,6 +2070,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-005 and the event code MeterRemoval",
       "post": {
         "summary": "Submit IF-005 with Event Code MeterRemoval message for validation",
+        "x-dip-intro": "Check a single IF-005 MeterRemoval message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-005-MeterRemoval",
         "tags": [
@@ -1899,6 +2134,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-005 and the event code MeterExchange",
       "post": {
         "summary": "Submit IF-005 with Event Code MeterExchange message for validation",
+        "x-dip-intro": "Check a single IF-005 MeterExchange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-005-MeterExchange",
         "tags": [
@@ -1962,6 +2198,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-005 and the event code MeterUpdate",
       "post": {
         "summary": "Submit IF-005 with Event Code MeterUpdate message for validation",
+        "x-dip-intro": "Check a single IF-005 MeterUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-005-MeterUpdate",
         "tags": [
@@ -2025,6 +2262,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-005 and the event code MeterHistoryUpdate",
       "post": {
         "summary": "Submit IF-005 with Event Code MeterHistoryUpdate message for validation",
+        "x-dip-intro": "Check a single IF-005 MeterHistoryUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-005-MeterHistoryUpdate",
         "tags": [
@@ -2088,6 +2326,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-006 and the event code MeterInstall",
       "post": {
         "summary": "Submit IF-006 with Event Code MeterInstall message for validation",
+        "x-dip-intro": "Check a single IF-006 MeterInstall message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-006-MeterInstall",
         "tags": [
@@ -2151,6 +2390,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-006 and the event code MeterRemoval",
       "post": {
         "summary": "Submit IF-006 with Event Code MeterRemoval message for validation",
+        "x-dip-intro": "Check a single IF-006 MeterRemoval message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-006-MeterRemoval",
         "tags": [
@@ -2214,6 +2454,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-006 and the event code MeterExchange",
       "post": {
         "summary": "Submit IF-006 with Event Code MeterExchange message for validation",
+        "x-dip-intro": "Check a single IF-006 MeterExchange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-006-MeterExchange",
         "tags": [
@@ -2277,6 +2518,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-006 and the event code MeterUpdate",
       "post": {
         "summary": "Submit IF-006 with Event Code MeterUpdate message for validation",
+        "x-dip-intro": "Check a single IF-006 MeterUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-006-MeterUpdate",
         "tags": [
@@ -2340,6 +2582,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-006 and the event code MeterHistoryUpdate",
       "post": {
         "summary": "Submit IF-006 with Event Code MeterHistoryUpdate message for validation",
+        "x-dip-intro": "Check a single IF-006 MeterHistoryUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-006-MeterHistoryUpdate",
         "tags": [
@@ -2403,6 +2646,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-007 and the event code EnergisationStatusChange",
       "post": {
         "summary": "Submit IF-007 with Event Code EnergisationStatusChange message for validation",
+        "x-dip-intro": "Check a single IF-007 EnergisationStatusChange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-007-EnergisationStatusChange",
         "tags": [
@@ -2466,6 +2710,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-007 and the event code EnergisationStatusFailure",
       "post": {
         "summary": "Submit IF-007 with Event Code EnergisationStatusFailure message for validation",
+        "x-dip-intro": "Check a single IF-007 EnergisationStatusFailure message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-007-EnergisationStatusFailure",
         "tags": [
@@ -2529,6 +2774,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-008 and the event code EnergisationStatusChange",
       "post": {
         "summary": "Submit IF-008 with Event Code EnergisationStatusChange message for validation",
+        "x-dip-intro": "Check a single IF-008 EnergisationStatusChange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-008-EnergisationStatusChange",
         "tags": [
@@ -2592,6 +2838,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-009 and the event code MPANDisconnection",
       "post": {
         "summary": "Submit IF-009 with Event Code MPANDisconnection message for validation",
+        "x-dip-intro": "Check a single IF-009 MPANDisconnection message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-009-MPANDisconnection",
         "tags": [
@@ -2655,6 +2902,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-009 and the event code MPANReconnection",
       "post": {
         "summary": "Submit IF-009 with Event Code MPANReconnection message for validation",
+        "x-dip-intro": "Check a single IF-009 MPANReconnection message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-009-MPANReconnection",
         "tags": [
@@ -2718,6 +2966,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-009 and the event code CSSDeRegistration",
       "post": {
         "summary": "Submit IF-009 with Event Code CSSDeRegistration message for validation",
+        "x-dip-intro": "Check a single IF-009 CSSDeRegistration message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-009-CSSDeRegistration",
         "tags": [
@@ -2781,6 +3030,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-013 and the event code ActivePowerDefaulted",
       "post": {
         "summary": "Submit IF-013 with Event Code ActivePowerDefaulted message for validation",
+        "x-dip-intro": "Check a single IF-013 ActivePowerDefaulted message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-013-ActivePowerDefaulted",
         "tags": [
@@ -2844,6 +3094,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-014 and the event code ActivePowerRejected",
       "post": {
         "summary": "Submit IF-014 with Event Code ActivePowerRejected message for validation",
+        "x-dip-intro": "Check a single IF-014 ActivePowerRejected message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-014-ActivePowerRejected",
         "tags": [
@@ -2907,6 +3158,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-014 and the event code ConsumptionOnDeEnergisedMPAN",
       "post": {
         "summary": "Submit IF-014 with Event Code ConsumptionOnDeEnergisedMPAN message for validation",
+        "x-dip-intro": "Check a single IF-014 ConsumptionOnDeEnergisedMPAN message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-014-ConsumptionOnDeEnergisedMPAN",
         "tags": [
@@ -2970,6 +3222,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-015 and the event code ConsumptionReplay",
       "post": {
         "summary": "Submit IF-015 with Event Code ConsumptionReplay message for validation",
+        "x-dip-intro": "Check a single IF-015 ConsumptionReplay message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-015-ConsumptionReplay",
         "tags": [
@@ -3033,6 +3286,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code AddressChg",
       "post": {
         "summary": "Submit IF-018 with Event Code AddressChg message for validation",
+        "x-dip-intro": "Check a single IF-018 AddressChg message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-AddressChg",
         "tags": [
@@ -3096,6 +3350,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code GSPChg",
       "post": {
         "summary": "Submit IF-018 with Event Code GSPChg message for validation",
+        "x-dip-intro": "Check a single IF-018 GSPChg message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-GSPChg",
         "tags": [
@@ -3159,6 +3414,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code DUOSTariffIDChg",
       "post": {
         "summary": "Submit IF-018 with Event Code DUOSTariffIDChg message for validation",
+        "x-dip-intro": "Check a single IF-018 DUOSTariffIDChg message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-DUOSTariffIDChg",
         "tags": [
@@ -3222,6 +3478,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code DomPremInd",
       "post": {
         "summary": "Submit IF-018 with Event Code DomPremInd message for validation",
+        "x-dip-intro": "Check a single IF-018 DomPremInd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-DomPremInd",
         "tags": [
@@ -3285,6 +3542,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code EnergyDirection",
       "post": {
         "summary": "Submit IF-018 with Event Code EnergyDirection message for validation",
+        "x-dip-intro": "Check a single IF-018 EnergyDirection message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-EnergyDirection",
         "tags": [
@@ -3348,6 +3606,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code DCCEnrolment",
       "post": {
         "summary": "Submit IF-018 with Event Code DCCEnrolment message for validation",
+        "x-dip-intro": "Check a single IF-018 DCCEnrolment message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-DCCEnrolment",
         "tags": [
@@ -3411,6 +3670,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-018 and the event code MUMIndicator",
       "post": {
         "summary": "Submit IF-018 with Event Code MUMIndicator message for validation",
+        "x-dip-intro": "Check a single IF-018 MUMIndicator message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-018-MUMIndicator",
         "tags": [
@@ -3474,6 +3734,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-019 and the event code LinkedImportExportCreate",
       "post": {
         "summary": "Submit IF-019 with Event Code LinkedImportExportCreate message for validation",
+        "x-dip-intro": "Check a single IF-019 LinkedImportExportCreate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-019-LinkedImportExportCreate",
         "tags": [
@@ -3537,6 +3798,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-019 and the event code LinkedImportExportAdd",
       "post": {
         "summary": "Submit IF-019 with Event Code LinkedImportExportAdd message for validation",
+        "x-dip-intro": "Check a single IF-019 LinkedImportExportAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-019-LinkedImportExportAdd",
         "tags": [
@@ -3600,6 +3862,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-019 and the event code LinkedImportExportRemove",
       "post": {
         "summary": "Submit IF-019 with Event Code LinkedImportExportRemove message for validation",
+        "x-dip-intro": "Check a single IF-019 LinkedImportExportRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-019-LinkedImportExportRemove",
         "tags": [
@@ -3663,6 +3926,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-019 and the event code RelatedCreate",
       "post": {
         "summary": "Submit IF-019 with Event Code RelatedCreate message for validation",
+        "x-dip-intro": "Check a single IF-019 RelatedCreate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-019-RelatedCreate",
         "tags": [
@@ -3726,6 +3990,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-019 and the event code RelatedAdd",
       "post": {
         "summary": "Submit IF-019 with Event Code RelatedAdd message for validation",
+        "x-dip-intro": "Check a single IF-019 RelatedAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-019-RelatedAdd",
         "tags": [
@@ -3789,6 +4054,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-019 and the event code RelatedRemove",
       "post": {
         "summary": "Submit IF-019 with Event Code RelatedRemove message for validation",
+        "x-dip-intro": "Check a single IF-019 RelatedRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-019-RelatedRemove",
         "tags": [
@@ -3852,6 +4118,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-020 and the event code LinkedImportExportCreate",
       "post": {
         "summary": "Submit IF-020 with Event Code LinkedImportExportCreate message for validation",
+        "x-dip-intro": "Check a single IF-020 LinkedImportExportCreate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-020-LinkedImportExportCreate",
         "tags": [
@@ -3915,6 +4182,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-020 and the event code LinkedImportExportAdd",
       "post": {
         "summary": "Submit IF-020 with Event Code LinkedImportExportAdd message for validation",
+        "x-dip-intro": "Check a single IF-020 LinkedImportExportAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-020-LinkedImportExportAdd",
         "tags": [
@@ -3978,6 +4246,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-020 and the event code LinkedImportExportRemove",
       "post": {
         "summary": "Submit IF-020 with Event Code LinkedImportExportRemove message for validation",
+        "x-dip-intro": "Check a single IF-020 LinkedImportExportRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-020-LinkedImportExportRemove",
         "tags": [
@@ -4041,6 +4310,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-020 and the event code RelatedCreate",
       "post": {
         "summary": "Submit IF-020 with Event Code RelatedCreate message for validation",
+        "x-dip-intro": "Check a single IF-020 RelatedCreate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-020-RelatedCreate",
         "tags": [
@@ -4104,6 +4374,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-020 and the event code RelatedAdd",
       "post": {
         "summary": "Submit IF-020 with Event Code RelatedAdd message for validation",
+        "x-dip-intro": "Check a single IF-020 RelatedAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-020-RelatedAdd",
         "tags": [
@@ -4167,6 +4438,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-020 and the event code RelatedRemove",
       "post": {
         "summary": "Submit IF-020 with Event Code RelatedRemove message for validation",
+        "x-dip-intro": "Check a single IF-020 RelatedRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-020-RelatedRemove",
         "tags": [
@@ -4230,6 +4502,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-021 and the event code ActivePower",
       "post": {
         "summary": "Submit IF-021 with Event Code ActivePower message for validation",
+        "x-dip-intro": "Check a single IF-021 ActivePower message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-021-ActivePower",
         "tags": [
@@ -4293,6 +4566,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-021 and the event code ReactivePower",
       "post": {
         "summary": "Submit IF-021 with Event Code ReactivePower message for validation",
+        "x-dip-intro": "Check a single IF-021 ReactivePower message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-021-ReactivePower",
         "tags": [
@@ -4356,6 +4630,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-022 and the event code LSSPeriodData",
       "post": {
         "summary": "Submit IF-022 with Event Code LSSPeriodData message for validation",
+        "x-dip-intro": "Check a single IF-022 LSSPeriodData message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-022-LSSPeriodData",
         "tags": [
@@ -4419,6 +4694,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-023 and the event code LSSTotalsData",
       "post": {
         "summary": "Submit IF-023 with Event Code LSSTotalsData message for validation",
+        "x-dip-intro": "Check a single IF-023 LSSTotalsData message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-023-LSSTotalsData",
         "tags": [
@@ -4482,6 +4758,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-024 and the event code SN-Vacant",
       "post": {
         "summary": "Submit IF-024 with Event Code SN-Vacant message for validation",
+        "x-dip-intro": "Check a single IF-024 SN-Vacant message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-024-SN-Vacant",
         "tags": [
@@ -4545,6 +4822,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-024 and the event code SN-NoComms",
       "post": {
         "summary": "Submit IF-024 with Event Code SN-NoComms message for validation",
+        "x-dip-intro": "Check a single IF-024 SN-NoComms message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-024-SN-NoComms",
         "tags": [
@@ -4608,6 +4886,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-024 and the event code SN-RemoteEnabled",
       "post": {
         "summary": "Submit IF-024 with Event Code SN-RemoteEnabled message for validation",
+        "x-dip-intro": "Check a single IF-024 SN-RemoteEnabled message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-024-SN-RemoteEnabled",
         "tags": [
@@ -4671,6 +4950,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-024 and the event code SN-RemoteDisabled",
       "post": {
         "summary": "Submit IF-024 with Event Code SN-RemoteDisabled message for validation",
+        "x-dip-intro": "Check a single IF-024 SN-RemoteDisabled message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-024-SN-RemoteDisabled",
         "tags": [
@@ -4734,6 +5014,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-024 and the event code SN-SupplierAC",
       "post": {
         "summary": "Submit IF-024 with Event Code SN-SupplierAC message for validation",
+        "x-dip-intro": "Check a single IF-024 SN-SupplierAC message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-024-SN-SupplierAC",
         "tags": [
@@ -4797,6 +5078,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-024 and the event code SN-OffPeakDec",
       "post": {
         "summary": "Submit IF-024 with Event Code SN-OffPeakDec message for validation",
+        "x-dip-intro": "Check a single IF-024 SN-OffPeakDec message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-024-SN-OffPeakDec",
         "tags": [
@@ -4860,6 +5142,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-025 and the event code ConsentGranularity",
       "post": {
         "summary": "Submit IF-025 with Event Code ConsentGranularity message for validation",
+        "x-dip-intro": "Check a single IF-025 ConsentGranularity message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-025-ConsentGranularity",
         "tags": [
@@ -4923,6 +5206,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-025 and the event code IHDInfo",
       "post": {
         "summary": "Submit IF-025 with Event Code IHDInfo message for validation",
+        "x-dip-intro": "Check a single IF-025 IHDInfo message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-025-IHDInfo",
         "tags": [
@@ -4986,6 +5270,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-025 and the event code SMSO",
       "post": {
         "summary": "Submit IF-025 with Event Code SMSO message for validation",
+        "x-dip-intro": "Check a single IF-025 SMSO message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-025-SMSO",
         "tags": [
@@ -5049,6 +5334,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-025 and the event code SSCandProfileClass",
       "post": {
         "summary": "Submit IF-025 with Event Code SSCandProfileClass message for validation",
+        "x-dip-intro": "Check a single IF-025 SSCandProfileClass message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-025-SSCandProfileClass",
         "tags": [
@@ -5112,6 +5398,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-026 and the event code ConsentGranularity",
       "post": {
         "summary": "Submit IF-026 with Event Code ConsentGranularity message for validation",
+        "x-dip-intro": "Check a single IF-026 ConsentGranularity message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-026-ConsentGranularity",
         "tags": [
@@ -5175,6 +5462,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-026 and the event code IHDInfo",
       "post": {
         "summary": "Submit IF-026 with Event Code IHDInfo message for validation",
+        "x-dip-intro": "Check a single IF-026 IHDInfo message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-026-IHDInfo",
         "tags": [
@@ -5238,6 +5526,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-026 and the event code SMSO",
       "post": {
         "summary": "Submit IF-026 with Event Code SMSO message for validation",
+        "x-dip-intro": "Check a single IF-026 SMSO message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-026-SMSO",
         "tags": [
@@ -5301,6 +5590,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-026 and the event code SSCandProfileClass",
       "post": {
         "summary": "Submit IF-026 with Event Code SSCandProfileClass message for validation",
+        "x-dip-intro": "Check a single IF-026 SSCandProfileClass message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-026-SSCandProfileClass",
         "tags": [
@@ -5364,6 +5654,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-027 and the event code ConsumptionAmendment",
       "post": {
         "summary": "Submit IF-027 with Event Code ConsumptionAmendment message for validation",
+        "x-dip-intro": "Check a single IF-027 ConsumptionAmendment message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-027-ConsumptionAmendment",
         "tags": [
@@ -5427,6 +5718,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-028 and the event code ConsumptionAmendment",
       "post": {
         "summary": "Submit IF-028 with Event Code ConsumptionAmendment message for validation",
+        "x-dip-intro": "Check a single IF-028 ConsumptionAmendment message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-028-ConsumptionAmendment",
         "tags": [
@@ -5490,6 +5782,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-031 and the event code MSApp",
       "post": {
         "summary": "Submit IF-031 with Event Code MSApp message for validation",
+        "x-dip-intro": "Check a single IF-031 MSApp message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-031-MSApp",
         "tags": [
@@ -5553,6 +5846,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-031 and the event code DSApp",
       "post": {
         "summary": "Submit IF-031 with Event Code DSApp message for validation",
+        "x-dip-intro": "Check a single IF-031 DSApp message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-031-DSApp",
         "tags": [
@@ -5616,6 +5910,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-032 and the event code MSAppInitialResp",
       "post": {
         "summary": "Submit IF-032 with Event Code MSAppInitialResp message for validation",
+        "x-dip-intro": "Check a single IF-032 MSAppInitialResp message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-032-MSAppInitialResp",
         "tags": [
@@ -5679,6 +5974,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-032 and the event code DSAppInitialResp",
       "post": {
         "summary": "Submit IF-032 with Event Code DSAppInitialResp message for validation",
+        "x-dip-intro": "Check a single IF-032 DSAppInitialResp message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-032-DSAppInitialResp",
         "tags": [
@@ -5742,6 +6038,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-033 and the event code MSAppSPRequest",
       "post": {
         "summary": "Submit IF-033 with Event Code MSAppSPRequest message for validation",
+        "x-dip-intro": "Check a single IF-033 MSAppSPRequest message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-033-MSAppSPRequest",
         "tags": [
@@ -5805,6 +6102,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-033 and the event code DSAppSPRequest",
       "post": {
         "summary": "Submit IF-033 with Event Code DSAppSPRequest message for validation",
+        "x-dip-intro": "Check a single IF-033 DSAppSPRequest message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-033-DSAppSPRequest",
         "tags": [
@@ -5868,6 +6166,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-034 and the event code MSAppSPResponse",
       "post": {
         "summary": "Submit IF-034 with Event Code MSAppSPResponse message for validation",
+        "x-dip-intro": "Check a single IF-034 MSAppSPResponse message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-034-MSAppSPResponse",
         "tags": [
@@ -5931,6 +6230,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-034 and the event code DSAppSPResponse",
       "post": {
         "summary": "Submit IF-034 with Event Code DSAppSPResponse message for validation",
+        "x-dip-intro": "Check a single IF-034 DSAppSPResponse message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-034-DSAppSPResponse",
         "tags": [
@@ -5994,6 +6294,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-034 and the event code SDS-MDRUpdate",
       "post": {
         "summary": "Submit IF-034 with Event Code SDS-MDRUpdate message for validation",
+        "x-dip-intro": "Check a single IF-034 SDS-MDRUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-034-SDS-MDRUpdate",
         "tags": [
@@ -6057,6 +6358,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code MSAppAccepted",
       "post": {
         "summary": "Submit IF-035 with Event Code MSAppAccepted message for validation",
+        "x-dip-intro": "Check a single IF-035 MSAppAccepted message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-MSAppAccepted",
         "tags": [
@@ -6120,6 +6422,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code MSAppRejected",
       "post": {
         "summary": "Submit IF-035 with Event Code MSAppRejected message for validation",
+        "x-dip-intro": "Check a single IF-035 MSAppRejected message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-MSAppRejected",
         "tags": [
@@ -6183,6 +6486,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code MSAppLapsed",
       "post": {
         "summary": "Submit IF-035 with Event Code MSAppLapsed message for validation",
+        "x-dip-intro": "Check a single IF-035 MSAppLapsed message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-MSAppLapsed",
         "tags": [
@@ -6246,6 +6550,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code DSAppAccepted",
       "post": {
         "summary": "Submit IF-035 with Event Code DSAppAccepted message for validation",
+        "x-dip-intro": "Check a single IF-035 DSAppAccepted message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-DSAppAccepted",
         "tags": [
@@ -6309,6 +6614,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code DSAppRejected",
       "post": {
         "summary": "Submit IF-035 with Event Code DSAppRejected message for validation",
+        "x-dip-intro": "Check a single IF-035 DSAppRejected message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-DSAppRejected",
         "tags": [
@@ -6372,6 +6678,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code DSAppLapsed",
       "post": {
         "summary": "Submit IF-035 with Event Code DSAppLapsed message for validation",
+        "x-dip-intro": "Check a single IF-035 DSAppLapsed message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-DSAppLapsed",
         "tags": [
@@ -6435,6 +6742,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code IMS-SendMTD",
       "post": {
         "summary": "Submit IF-035 with Event Code IMS-SendMTD message for validation",
+        "x-dip-intro": "Check a single IF-035 IMS-SendMTD message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-IMS-SendMTD",
         "tags": [
@@ -6498,6 +6806,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code SDS-MDROutcome",
       "post": {
         "summary": "Submit IF-035 with Event Code SDS-MDROutcome message for validation",
+        "x-dip-intro": "Check a single IF-035 SDS-MDROutcome message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-SDS-MDROutcome",
         "tags": [
@@ -6561,6 +6870,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-035 and the event code DCC-MDROutcome",
       "post": {
         "summary": "Submit IF-035 with Event Code DCC-MDROutcome message for validation",
+        "x-dip-intro": "Check a single IF-035 DCC-MDROutcome message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-035-DCC-MDROutcome",
         "tags": [
@@ -6624,6 +6934,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-036 and the event code MSAppActive",
       "post": {
         "summary": "Submit IF-036 with Event Code MSAppActive message for validation",
+        "x-dip-intro": "Check a single IF-036 MSAppActive message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-036-MSAppActive",
         "tags": [
@@ -6687,6 +6998,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-036 and the event code DSAppActive",
       "post": {
         "summary": "Submit IF-036 with Event Code DSAppActive message for validation",
+        "x-dip-intro": "Check a single IF-036 DSAppActive message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-036-DSAppActive",
         "tags": [
@@ -6750,6 +7062,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-037 and the event code MSDeApp",
       "post": {
         "summary": "Submit IF-037 with Event Code MSDeApp message for validation",
+        "x-dip-intro": "Check a single IF-037 MSDeApp message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-037-MSDeApp",
         "tags": [
@@ -6813,6 +7126,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-037 and the event code DSDeApp",
       "post": {
         "summary": "Submit IF-037 with Event Code DSDeApp message for validation",
+        "x-dip-intro": "Check a single IF-037 DSDeApp message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-037-DSDeApp",
         "tags": [
@@ -6876,6 +7190,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-037 and the event code MSDeAppUpdate",
       "post": {
         "summary": "Submit IF-037 with Event Code MSDeAppUpdate message for validation",
+        "x-dip-intro": "Check a single IF-037 MSDeAppUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-037-MSDeAppUpdate",
         "tags": [
@@ -6939,6 +7254,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-037 and the event code DSDeAppUpdate",
       "post": {
         "summary": "Submit IF-037 with Event Code DSDeAppUpdate message for validation",
+        "x-dip-intro": "Check a single IF-037 DSDeAppUpdate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-037-DSDeAppUpdate",
         "tags": [
@@ -7002,6 +7318,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-038 and the event code DirectContractMSAdd",
       "post": {
         "summary": "Submit IF-038 with Event Code DirectContractMSAdd message for validation",
+        "x-dip-intro": "Check a single IF-038 DirectContractMSAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-038-DirectContractMSAdd",
         "tags": [
@@ -7065,6 +7382,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-038 and the event code DirectContractDSAdd",
       "post": {
         "summary": "Submit IF-038 with Event Code DirectContractDSAdd message for validation",
+        "x-dip-intro": "Check a single IF-038 DirectContractDSAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-038-DirectContractDSAdd",
         "tags": [
@@ -7128,6 +7446,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-038 and the event code DirectContractMSRemove",
       "post": {
         "summary": "Submit IF-038 with Event Code DirectContractMSRemove message for validation",
+        "x-dip-intro": "Check a single IF-038 DirectContractMSRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-038-DirectContractMSRemove",
         "tags": [
@@ -7191,6 +7510,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-038 and the event code DirectContractDSRemove",
       "post": {
         "summary": "Submit IF-038 with Event Code DirectContractDSRemove message for validation",
+        "x-dip-intro": "Check a single IF-038 DirectContractDSRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-038-DirectContractDSRemove",
         "tags": [
@@ -7254,6 +7574,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-039 and the event code DirectContractMSAdd",
       "post": {
         "summary": "Submit IF-039 with Event Code DirectContractMSAdd message for validation",
+        "x-dip-intro": "Check a single IF-039 DirectContractMSAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-039-DirectContractMSAdd",
         "tags": [
@@ -7317,6 +7638,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-039 and the event code DirectContractDSAdd",
       "post": {
         "summary": "Submit IF-039 with Event Code DirectContractDSAdd message for validation",
+        "x-dip-intro": "Check a single IF-039 DirectContractDSAdd message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-039-DirectContractDSAdd",
         "tags": [
@@ -7380,6 +7702,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-039 and the event code DirectContractMSRemove",
       "post": {
         "summary": "Submit IF-039 with Event Code DirectContractMSRemove message for validation",
+        "x-dip-intro": "Check a single IF-039 DirectContractMSRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-039-DirectContractMSRemove",
         "tags": [
@@ -7443,6 +7766,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-039 and the event code DirectContractDSRemove",
       "post": {
         "summary": "Submit IF-039 with Event Code DirectContractDSRemove message for validation",
+        "x-dip-intro": "Check a single IF-039 DirectContractDSRemove message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-039-DirectContractDSRemove",
         "tags": [
@@ -7506,6 +7830,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-040 and the event code AnnualConsumption",
       "post": {
         "summary": "Submit IF-040 with Event Code AnnualConsumption message for validation",
+        "x-dip-intro": "Check a single IF-040 AnnualConsumption message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-040-AnnualConsumption",
         "tags": [
@@ -7569,6 +7894,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingRemv",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingRemv message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingRemv message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingRemv",
         "tags": [
@@ -7632,6 +7958,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingInstl",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingInstl message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingInstl message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingInstl",
         "tags": [
@@ -7695,6 +8022,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingEnergisationChg",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingEnergisationChg message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingEnergisationChg message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingEnergisationChg",
         "tags": [
@@ -7758,6 +8086,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingCOR",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingCOR message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingCOR message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingCOR",
         "tags": [
@@ -7821,6 +8150,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingOnSite",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingOnSite message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingOnSite message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingOnSite",
         "tags": [
@@ -7884,6 +8214,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingCOS",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingCOS message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingCOS message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingCOS",
         "tags": [
@@ -7947,6 +8278,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code DSEstimate",
       "post": {
         "summary": "Submit IF-041 with Event Code DSEstimate message for validation",
+        "x-dip-intro": "Check a single IF-041 DSEstimate message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-DSEstimate",
         "tags": [
@@ -8010,6 +8342,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code SupplierAgreedCOS",
       "post": {
         "summary": "Submit IF-041 with Event Code SupplierAgreedCOS message for validation",
+        "x-dip-intro": "Check a single IF-041 SupplierAgreedCOS message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-SupplierAgreedCOS",
         "tags": [
@@ -8073,6 +8406,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingOverride",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingOverride message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingOverride message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingOverride",
         "tags": [
@@ -8136,6 +8470,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-041 and the event code ReadingRemote",
       "post": {
         "summary": "Submit IF-041 with Event Code ReadingRemote message for validation",
+        "x-dip-intro": "Check a single IF-041 ReadingRemote message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-041-ReadingRemote",
         "tags": [
@@ -8199,6 +8534,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-043 and the event code ConnectionTypeChange",
       "post": {
         "summary": "Submit IF-043 with Event Code ConnectionTypeChange message for validation",
+        "x-dip-intro": "Check a single IF-043 ConnectionTypeChange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-043-ConnectionTypeChange",
         "tags": [
@@ -8262,6 +8598,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-044 and the event code MarketSegmentChange",
       "post": {
         "summary": "Submit IF-044 with Event Code MarketSegmentChange message for validation",
+        "x-dip-intro": "Check a single IF-044 MarketSegmentChange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-044-MarketSegmentChange",
         "tags": [
@@ -8325,6 +8662,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-045 and the event code InvalidMarketSegment",
       "post": {
         "summary": "Submit IF-045 with Event Code InvalidMarketSegment message for validation",
+        "x-dip-intro": "Check a single IF-045 InvalidMarketSegment message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-045-InvalidMarketSegment",
         "tags": [
@@ -8388,6 +8726,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-045 and the event code ConsentGranularityInvalid",
       "post": {
         "summary": "Submit IF-045 with Event Code ConsentGranularityInvalid message for validation",
+        "x-dip-intro": "Check a single IF-045 ConsentGranularityInvalid message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-045-ConsentGranularityInvalid",
         "tags": [
@@ -8451,6 +8790,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-045 and the event code NoMSAppointed",
       "post": {
         "summary": "Submit IF-045 with Event Code NoMSAppointed message for validation",
+        "x-dip-intro": "Check a single IF-045 NoMSAppointed message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-045-NoMSAppointed",
         "tags": [
@@ -8514,6 +8854,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-045 and the event code NoDSAppointed",
       "post": {
         "summary": "Submit IF-045 with Event Code NoDSAppointed message for validation",
+        "x-dip-intro": "Check a single IF-045 NoDSAppointed message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-045-NoDSAppointed",
         "tags": [
@@ -8577,6 +8918,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-050 and the event code MPANCreation",
       "post": {
         "summary": "Submit IF-050 with Event Code MPANCreation message for validation",
+        "x-dip-intro": "Check a single IF-050 MPANCreation message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-050-MPANCreation",
         "tags": [
@@ -8640,6 +8982,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-050 and the event code MPStatusChange",
       "post": {
         "summary": "Submit IF-050 with Event Code MPStatusChange message for validation",
+        "x-dip-intro": "Check a single IF-050 MPStatusChange message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-050-MPStatusChange",
         "tags": [
@@ -8703,6 +9046,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-050 and the event code GreenDeal",
       "post": {
         "summary": "Submit IF-050 with Event Code GreenDeal message for validation",
+        "x-dip-intro": "Check a single IF-050 GreenDeal message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-050-GreenDeal",
         "tags": [
@@ -8766,6 +9110,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-051",
       "post": {
         "summary": "Submit IF-051 with Event Code GreenDeal message for validation",
+        "x-dip-intro": "Check a single IF-051 EESRefresh message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-051",
         "tags": [
@@ -8829,6 +9174,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-061 and the event code MDRStart",
       "post": {
         "summary": "Submit IF-061 with Event Code MDRStart message for validation",
+        "x-dip-intro": "Check a single IF-061 MDRStart message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-061-MDRStart",
         "tags": [
@@ -8892,6 +9238,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-062 and the event code MDRStartResponse",
       "post": {
         "summary": "Submit IF-062 with Event Code MDRStartResponse message for validation",
+        "x-dip-intro": "Check a single IF-062 MDRStartResponse message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-062-MDRStartResponse",
         "tags": [
@@ -8955,6 +9302,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-063 and the event code MDRStop",
       "post": {
         "summary": "Submit IF-063 with Event Code MDRStop message for validation",
+        "x-dip-intro": "Check a single IF-063 MDRStop message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-063-MDRStop",
         "tags": [
@@ -9018,6 +9366,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-064 and the event code MDRConsumption",
       "post": {
         "summary": "Submit IF-064 with Event Code MDRConsumption message for validation",
+        "x-dip-intro": "Check a single IF-064 MDRConsumption message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-064-MDRConsumption",
         "tags": [
@@ -9081,6 +9430,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-065 and the event code ReadingRemote",
       "post": {
         "summary": "Submit IF-065 with Event Code ReadingRemote message for validation",
+        "x-dip-intro": "Check a single IF-065 ReadingRemote message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-065-ReadingRemote",
         "tags": [
@@ -9144,6 +9494,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-065 and the event code MDRInstantaneous",
       "post": {
         "summary": "Submit IF-065 with Event Code MDRInstantaneous message for validation",
+        "x-dip-intro": "Check a single IF-065 MDRInstantaneous message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-065-MDRInstantaneous",
         "tags": [
@@ -9207,6 +9558,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-065 and the event code MDRTOU",
       "post": {
         "summary": "Submit IF-065 with Event Code MDRTOU message for validation",
+        "x-dip-intro": "Check a single IF-065 MDRTOU message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-065-MDRTOU",
         "tags": [
@@ -9270,6 +9622,7 @@
       "description": "Validates DIP messages. Need to specify message channel IF-065 and the event code MDRConsumption",
       "post": {
         "summary": "Submit IF-065 with Event Code MDRConsumption message for validation",
+        "x-dip-intro": "Check a single IF-065 MDRConsumption message against DIP validation. For testing and debugging only.",
         "description": "Allows a Market Participant to validate a single messages for debugging purposes only",
         "operationId": "validate-IF-065-MDRConsumption",
         "tags": [
@@ -9343,6 +9696,15 @@
         "name": "recipient-id",
         "in": "path",
         "required": true,
+        "schema": {
+          "$ref": "#/components/schemas/DT-006-DIPParticipantID"
+        }
+      },
+      "DipId": {
+        "name": "dip-id",
+        "in": "path",
+        "required": true,
+        "description": "DIP participant id of the sender or recipient of the message, depending on the endpoint",
         "schema": {
           "$ref": "#/components/schemas/DT-006-DIPParticipantID"
         }
@@ -9873,13 +10235,18 @@
         ],
         "properties": {
           "datetimeFrom": {
-            "$ref": "#/components/schemas/DT-003-DateTime"
+            "$ref": "#/components/schemas/DT-003N-DateTime"
           },
           "datetimeTo": {
-            "$ref": "#/components/schemas/DT-003-DateTime"
+            "$ref": "#/components/schemas/DT-003N-DateTime"
           },
-          "transactionID": {
-            "$ref": "#/components/schemas/DT-014N-DIPTransactionID"
+          "transactionIDs": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 100,
+            "items": {
+              "$ref": "#/components/schemas/DT-014-DIPTransactionID"
+            }
           },
           "senderUniqueReference": {
             "$ref": "#/components/schemas/DT-995N-SenderUniqueReference"
@@ -10031,7 +10398,12 @@
             "$ref": "#/components/schemas/DT-014-DIPTransactionID"
           },
           "DIPCorrelationID": {
-            "$ref": "#/components/schemas/DT-011N-CorrelationID",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DT-011N-CorrelationID"
+              }
+            ],
+            "nullable": true,
             "example": "CI-BP09-20220401-1234567890123",
             "description": "Correlation ID generated by the DIP (DI-987-DIP-Correlation-ID), sourced from the D0 block. Nullable per catalogue — CONFIRMED: the Message Tracker stores only the D0-block correlation ID, governed by the \"Correlation ID Created?\" (Yes/No/Copy) rule. When that rule evaluates to No, the D0 block correlation ID is null, and null is the correct representation here (not empty string \"\").\n"
           },
@@ -10106,7 +10478,12 @@
             "$ref": "#/components/schemas/DT-014N-DIPTransactionID"
           },
           "DIPCorrelationID": {
-            "$ref": "#/components/schemas/DT-011N-CorrelationID",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DT-011N-CorrelationID"
+              }
+            ],
+            "nullable": true,
             "example": "CI-BP09-20220401-1234567890123",
             "description": "Correlation ID generated by the DIP, sourced from the D0 block (DI-987-DIP-Correlation-ID). Null when \"Correlation ID Created?\" evaluates to No — confirmed as correct behaviour.\n"
           },
@@ -10125,7 +10502,11 @@
             "description": "Processing stage within the DIP pipeline. StatusMessage added per confirmed stage-to-status mapping below (delivery-status callback stage, distinct from Outbound itself).\n"
           },
           "Status": {
-            "$ref": "#/components/schemas/DIPStatusValue",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DIPStatusValue"
+              }
+            ],
             "description": "Status value for this journal entry. Uses a shared enum (DIPStatusValue) across all DIPStage values for consistency, per review feedback — NOT every value in the shared enum is valid for every stage. Confirmed allowed values per stage:\n* Inbound: GoodToGo, InternalServerError, InboundRuleFailure, Exception * Addressing: SentToTopic, Exception, Failed * MPANUpdateQueue: OK, Exception * Outbound: Delivered, DeliveryFailure, RejectedByRecipient,\n  Retrying, UnknownDeliveryStatus, RetriesExhausted, Exception, Paused\n* StatusMessage: Delivered, DeliveryFailure, Retrying,\n  UnknownDeliveryStatus, Paused\n\nNOTE: OpenAPI 3.0.x cannot express a conditional constraint (\"if DIPStage=X then Status must be one of Y\") on sibling properties within a single schema — the shared enum below is the closest single-schema representation. Enforcing the per-stage subset would require either (a) migrating to OpenAPI 3.1 and using if/then/else, or (b) modelling JournalEntry as a oneOf/discriminator keyed on DIPStage, each variant with its own Status enum. Flagging as a design decision rather than making it unilaterally — let me know which approach you want and I'll restructure accordingly.\n"
           },
           "StatusCode": {
@@ -10137,7 +10518,12 @@
             "$ref": "#/components/schemas/DT-005N-StatusErrorMessage"
           },
           "Recipient": {
-            "$ref": "#/components/schemas/DT-006N-DIPParticipantID",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DT-006N-DIPParticipantID"
+              }
+            ],
+            "nullable": true,
             "description": "Single resolved recipient DIP ID; populated at Outbound stage."
           },
           "Recipients": {
@@ -24496,7 +24882,8 @@
         "description": "Unique identifier for this REP message batch (GUID)",
         "type": "string",
         "format": "uuid",
-        "maxLength": 200,
+        "minLength": 36,
+        "maxLength": 36,
         "example": "b6f2c9a1-4e7d-4a3b-9c1e-2f0a8d5e6b71"
       },
       "DI-958-Total-Parts": {
